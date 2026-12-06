@@ -14,16 +14,16 @@
   },
   {
     "product_key": "kielbasa",
-    "name": "Kiełbasa śląska Morliny Duża Paczka",
-    "store": "Biedronka",
-    "old_price": 2.69,
-    "new_price": 1.19,
-    "promo_text": "z kartą lub aplikacją Moja Biedronka; 55% taniej; limit dzienny 3 kg",
+    "name": "PIKOK Kiełbasa śląska, XXL",
+    "store": "Lidl",
+    "old_price": 33.9,
+    "new_price": 14.9,
+    "promo_text": "−56%",
     "min_quantity": 1,
-    "valid_until": "04.12-06.12",
-    "pack": "100 g",
-    "image": "",
-    "image_file": ""
+    "valid_until": "07.12–09.12",
+    "pack": "1,5 kg",
+    "image": "https://www.lidl.pl/assets/gcpccd9feb8471c4a5d950bb420b9fdf0a2.png",
+    "image_file": "lidl_11437091.webp"
   },
   {
     "product_key": "orange",
@@ -109,23 +109,10 @@
     "store": "Biedronka",
     "old_price": 5.99,
     "new_price": 2.99,
-    "promo_text": "z kartą Moja Biedronka, 50% taniej przy zakupie 3 szt.; limit dzienny 9 szt.",
+    "promo_text": "z kartą lub apką Moja Biedronka, 50% taniej przy zakupie 3 szt., limit dzienny 9 szt. na kartę MB",
     "min_quantity": 3,
-    "valid_until": "04.12-06.12",
+    "valid_until": "30.11",
     "pack": "200 g",
-    "image": "",
-    "image_file": ""
-  },
-  {
-    "product_key": "orange",
-    "name": "Pomarańcze deserowe na wagę",
-    "store": "Biedronka",
-    "old_price": 6.99,
-    "new_price": 3.49,
-    "promo_text": "",
-    "min_quantity": 1,
-    "valid_until": "06.12",
-    "pack": "1 kg",
     "image": "",
     "image_file": ""
   },
@@ -299,19 +286,6 @@
     "image_file": "biedronka_b968be281896.webp"
   },
   {
-    "product_key": "ham",
-    "name": "Szynka konserwowa Kraina Wędlin, 200 g",
-    "store": "Biedronka",
-    "old_price": 6.99,
-    "new_price": 3.84,
-    "promo_text": "z kartą Moja Biedronka, drugi 90% taniej, każda 2 sztuki; limit dzienny 6 szt.",
-    "min_quantity": 2,
-    "valid_until": "04.12-06.12",
-    "pack": "200 g",
-    "image": "https://zakupy.biedronka.pl/dw/image/v2/BKFJ_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw6cd38c9e/images/hi-res/0339F99F1219513DDBD2572F9ACACA03.jpg?sw=500&sh=500&sm=fit",
-    "image_file": "biedronka_81b20e14a9b8.webp"
-  },
-  {
     "product_key": "hard_cheese",
     "name": "PILOS Holenderska gouda w plastrach",
     "store": "Lidl",
@@ -377,6 +351,19 @@
     "image_file": ""
   },
   {
+    "product_key": "orange",
+    "name": "Pomarańcze deserowe na wagę",
+    "store": "Biedronka",
+    "old_price": 6.99,
+    "new_price": 3.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "04.12-06.12",
+    "pack": "1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "sausage",
     "name": "Kabanosy Extra na raz Kraina Wędlin, 50 g (różne rodzaje)",
     "store": "Biedronka",
@@ -388,6 +375,19 @@
     "pack": "50 g",
     "image": "",
     "image_file": ""
+  },
+  {
+    "product_key": "lettuce",
+    "name": "Sałata lodowa",
+    "store": "Lidl",
+    "old_price": 5.99,
+    "new_price": 3.49,
+    "promo_text": "−41%",
+    "min_quantity": 1,
+    "valid_until": "07.12–09.12",
+    "pack": "1 szt.",
+    "image": "https://www.lidl.pl/assets/gcpeb805891366c44be80ea427dd470ba76.png",
+    "image_file": "lidl_11151017.webp"
   },
   {
     "product_key": "lettuce",
@@ -481,12 +481,25 @@
     "image_file": ""
   },
   {
+    "product_key": "hard_cheese",
+    "name": "PILOS Ser edam w plastrach, XXL",
+    "store": "Lidl",
+    "old_price": 29.89,
+    "new_price": 17.99,
+    "promo_text": "−39%",
+    "min_quantity": 1,
+    "valid_until": "07.12–09.12",
+    "pack": "1 kg",
+    "image": "https://www.lidl.pl/assets/gcp1137e78f5b4c4cf19f8a04da625b04de.png",
+    "image_file": "lidl_11432037.webp"
+  },
+  {
     "product_key": "chicken_breast",
     "name": "Świeży filet z piersi kurczaka Kraina Mięs, Mega Paka",
     "store": "Biedronka",
     "old_price": 24.9,
     "new_price": 14.99,
-    "promo_text": "z kartą lub aplikacją Moja Biedronka",
+    "promo_text": "z kartą lub apką Moja Biedronka (39% taniej)",
     "min_quantity": 1,
     "valid_until": "04.12-06.12",
     "pack": "1 kg",
@@ -544,19 +557,6 @@
     "pack": "800 ml",
     "image": "https://zakupy.biedronka.pl/dw/image/v2/BKFJ_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwd725fa69/images/hi-res/30223255EF9A03061966061E68D4B4B9.jpg?sw=500&sh=500&sm=fit",
     "image_file": "biedronka_900334a953dd.webp"
-  },
-  {
-    "product_key": "white_fish",
-    "name": "Paluszki z fileta z dorsza panierowane Marinero 300 g",
-    "store": "Biedronka",
-    "old_price": 19.99,
-    "new_price": 12.49,
-    "promo_text": "drugi za 5 zł, z kartą lub aplikacją Moja Biedronka; limit dzienny 3 szt.",
-    "min_quantity": 2,
-    "valid_until": "04.12-06.12",
-    "pack": "300 g",
-    "image": "",
-    "image_file": ""
   },
   {
     "product_key": "butter",
@@ -715,6 +715,19 @@
     "image_file": ""
   },
   {
+    "product_key": "bacon",
+    "name": "RZEŹNIK Boczek, XXL",
+    "store": "Lidl",
+    "old_price": 14.99,
+    "new_price": 9.99,
+    "promo_text": "−33%",
+    "min_quantity": 1,
+    "valid_until": "07.12–12.12",
+    "pack": "1 kg",
+    "image": "https://www.lidl.pl/assets/gcpc87b7609e7cb4622aa93f29b5ee849e3.png",
+    "image_file": "lidl_11431673.webp"
+  },
+  {
     "product_key": "berries",
     "name": "Truskawki, opak. 250 g",
     "store": "Biedronka",
@@ -816,6 +829,19 @@
     "pack": "100 g",
     "image": "",
     "image_file": ""
+  },
+  {
+    "product_key": "butter",
+    "name": "Mlekovita Masło klarowane 99,8%",
+    "store": "Lidl",
+    "old_price": 22.99,
+    "new_price": 15.99,
+    "promo_text": "−30%",
+    "min_quantity": 1,
+    "valid_until": "07.12–09.12",
+    "pack": "500 g",
+    "image": "https://www.lidl.pl/assets/gcp842c17555523497a9cb68fd52f980867.png",
+    "image_file": "lidl_11408051.webp"
   },
   {
     "product_key": "lime",
@@ -995,6 +1021,19 @@
     "image_file": "biedronka_ac98c27fa6e7.webp"
   },
   {
+    "product_key": "salmon",
+    "name": "MOWI Łosoś atlantycki, filet ze skórą, XXL",
+    "store": "Lidl",
+    "old_price": 6.99,
+    "new_price": 4.99,
+    "promo_text": "−28%",
+    "min_quantity": 1,
+    "valid_until": "07.12–13.12",
+    "pack": "100 g",
+    "image": "https://www.lidl.pl/assets/gcpa756bd22fbdc46938f6617597723856a.png",
+    "image_file": "lidl_11006115.webp"
+  },
+  {
     "product_key": "yogurt",
     "name": "Jogurt z błonnikiem Activia, 165 g",
     "store": "Biedronka",
@@ -1026,9 +1065,9 @@
     "store": "Biedronka",
     "old_price": 24.99,
     "new_price": 17.99,
-    "promo_text": "produkt polski",
+    "promo_text": "",
     "min_quantity": 1,
-    "valid_until": "06.12",
+    "valid_until": "30.11-2.12",
     "pack": "1 kg",
     "image": "",
     "image_file": ""
@@ -1383,6 +1422,19 @@
     "image_file": "biedronka_dd75073cba61.webp"
   },
   {
+    "product_key": "white_fish",
+    "name": "Mintaj, filet bez skóry, XXL",
+    "store": "Lidl",
+    "old_price": 5.79,
+    "new_price": 4.39,
+    "promo_text": "−24%",
+    "min_quantity": 1,
+    "valid_until": "07.12–13.12",
+    "pack": "100 g",
+    "image": "https://www.lidl.pl/assets/gcp8ee1d6ae51404473ab0c905dff7449b1.png",
+    "image_file": "lidl_11438174.webp"
+  },
+  {
     "product_key": "berries",
     "name": "Wiśnie bez pestek Mroźna Kraina, 500 g",
     "store": "Biedronka",
@@ -1458,6 +1510,19 @@
     "pack": "400 g",
     "image": "",
     "image_file": ""
+  },
+  {
+    "product_key": "cottage_cheese",
+    "name": "Deluxe Twaróg sernikowy 24%",
+    "store": "Lidl",
+    "old_price": 18.99,
+    "new_price": 14.99,
+    "promo_text": "−21%",
+    "min_quantity": 1,
+    "valid_until": "07.12–09.12",
+    "pack": "1 kg",
+    "image": "https://www.lidl.pl/assets/gcpcad34bba193a44e8b8d378ba6f321957.png",
+    "image_file": "lidl_11408476.webp"
   },
   {
     "product_key": "cabbage",
