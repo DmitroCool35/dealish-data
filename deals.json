@@ -169,6 +169,32 @@
     "image_file": ""
   },
   {
+    "product_key": "sausage",
+    "name": "CENA BEZ PROMOCJI Kiełbasa Jak Słoikowa 280g",
+    "store": "Dino",
+    "old_price": 5.99,
+    "new_price": 2.99,
+    "promo_text": "przy zakupie 2 szt.",
+    "min_quantity": 2,
+    "valid_until": "",
+    "pack": "Kiełbasa Jak Słoikowa 280g",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "banana",
+    "name": "Banan kg",
+    "store": "Dino",
+    "old_price": 6.99,
+    "new_price": 3.49,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "",
+    "image": "https://api.marketdino.pl/media/filer_public/51/49/5149da7b-9ce8-4819-8da3-4cb9efe4f50c/banany_3.png?v=1",
+    "image_file": "dino_c2a41db67c64.webp"
+  },
+  {
     "product_key": "bell_pepper",
     "name": "Pomidorki papryczkowe, opak. 500 g",
     "store": "Biedronka",
@@ -650,6 +676,19 @@
     "image_file": "biedronka_ed3b948595a8.webp"
   },
   {
+    "product_key": "avocado",
+    "name": "Awokado 1 kg",
+    "store": "Dino",
+    "old_price": 24.99,
+    "new_price": 15.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "1 kg",
+    "image": "https://api.marketdino.pl/media/filer_public_thumbnails/filer_public/bb/88/bb88bdbf-bf26-4598-a175-cfe36a0999f8/tlo-kafelka-01.png__800x1300_ALIAS-desktop_group_banner_format-WEBP_subsampling-2.webp?v=1",
+    "image_file": "dino_efeadcf695bc.webp"
+  },
+  {
     "product_key": "hard_cheese",
     "name": "Ser żółty w plastrach Rycki Edam 135 g",
     "store": "Biedronka",
@@ -752,6 +791,19 @@
     "pack": "14.03 zł/kg",
     "image": "",
     "image_file": ""
+  },
+  {
+    "product_key": "bread",
+    "name": "za szt. Bagietka Foodmakers 230g mix",
+    "store": "Dino",
+    "old_price": 8.99,
+    "new_price": 5.99,
+    "promo_text": "przy zakupie 2 szt.",
+    "min_quantity": 2,
+    "valid_until": "",
+    "pack": "Bagietka Foodmakers 230g mix",
+    "image": "https://api.marketdino.pl/media/filer_public/2f/31/2f3196ed-3995-4a46-86ef-1c6bee31b8cf/bagietka_1_01.jpg?v=1",
+    "image_file": "dino_e7847876ea95.webp"
   },
   {
     "product_key": "berries",
@@ -868,6 +920,32 @@
     "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/8f79635e-44be-4093-aead-54451e2e4818/500x500.jpg",
     "image_file": "auchan_00825850.webp",
     "valid_until": ""
+  },
+  {
+    "product_key": "sausage",
+    "name": "Kabanosy wyborowe",
+    "store": "Dino",
+    "old_price": 43.99,
+    "new_price": 29.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "",
+    "image": "https://api.marketdino.pl/media/filer_public/84/90/84906a3e-d71e-4d22-a00e-da317c3225c0/kabanosy_wyborowe_74220_copy.webp?v=1",
+    "image_file": "dino_9bc0e3d44f32.webp"
+  },
+  {
+    "product_key": "milk",
+    "name": "za szt. Mleko spożywcze świeże 2% Krasula 1l",
+    "store": "Dino",
+    "old_price": 2.89,
+    "new_price": 1.99,
+    "promo_text": "przy zakupie 3 szt.",
+    "min_quantity": 3,
+    "valid_until": "",
+    "pack": "Mleko spożywcze świeże 2% Krasula 1l",
+    "image": "https://api.marketdino.pl/media/filer_public/9a/93/9a935f52-4d6b-4072-aceb-6c7e2cc2e7ab/9776.png?v=1",
+    "image_file": "dino_77df6639c1c2.webp"
   },
   {
     "product_key": "hard_cheese",
@@ -1500,6 +1578,32 @@
     "image_file": "biedronka_f7ddb4520767.webp"
   },
   {
+    "product_key": "cream_cheese",
+    "name": "Serek kanapkowy Hochland 3 rodzaje, 130 g",
+    "store": "Dino",
+    "old_price": 3.79,
+    "new_price": 2.89,
+    "promo_text": "przy zakupie 3 szt.",
+    "min_quantity": 3,
+    "valid_until": "",
+    "pack": "3 rodzaje, 130 g",
+    "image": "https://api.marketdino.pl/media/filer_public_thumbnails/filer_public/9a/b2/9ab22a42-6bf7-416c-aec4-f39582307677/tlo-kafelka-03.png__800x1300_ALIAS-desktop_group_banner_format-WEBP_subsampling-2.webp?v=1",
+    "image_file": "dino_3bfe0da90ccd.webp"
+  },
+  {
+    "product_key": "dumplings_frozen",
+    "name": "Knedle ze śliwkami Kuchnia Smaku 600g",
+    "store": "Dino",
+    "old_price": 6.49,
+    "new_price": 4.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "",
+    "image": "https://api.marketdino.pl/media/filer_public/bc/c7/bcc78ec5-3d7f-4633-86e0-46bfbf5b3da7/5901912628311.webp?v=1",
+    "image_file": "dino_ddc55ef4f2dd.webp"
+  },
+  {
     "product_key": "salami",
     "name": "Kiełbasa sucha krakowska z szynki Olewnik 150 g",
     "store": "Biedronka",
@@ -1550,6 +1654,19 @@
     "pack": "100 g",
     "image": "",
     "image_file": ""
+  },
+  {
+    "product_key": "frankfurters",
+    "name": "Parówki z szynki Krakus 240 g",
+    "store": "Dino",
+    "old_price": 7.69,
+    "new_price": 5.99,
+    "promo_text": "przy zakupie 3 szt.",
+    "min_quantity": 3,
+    "valid_until": "",
+    "pack": "240 g",
+    "image": "https://api.marketdino.pl/media/filer_public_thumbnails/filer_public/3d/57/3d5793d2-55fd-4eb5-8c4e-7930e6220ae4/tlo-kafelka-01.png__800x1300_ALIAS-desktop_group_banner_format-WEBP_subsampling-2.webp?v=1",
+    "image_file": "dino_959b0dcbf2b3.webp"
   },
   {
     "product_key": "cabbage",
@@ -1655,6 +1772,19 @@
     "image_file": ""
   },
   {
+    "product_key": "pasta",
+    "name": "za szt. Makaron tagliatelle Kopcza 400g",
+    "store": "Dino",
+    "old_price": 4.99,
+    "new_price": 3.95,
+    "promo_text": "przy zakupie 2 szt.",
+    "min_quantity": 2,
+    "valid_until": "",
+    "pack": "Makaron tagliatelle Kopcza 400g",
+    "image": "https://api.marketdino.pl/media/filer_public/57/a6/57a6d389-d52f-458c-a825-e9f984cb19df/image.jpeg?v=1",
+    "image_file": "dino_9df4d515a554.webp"
+  },
+  {
     "product_key": "beetroot",
     "name": "Ryneczek Lidla Buraki czerwone, luzem",
     "store": "Lidl",
@@ -1692,6 +1822,19 @@
     "pack": "7.98 zł/kg",
     "image": "https://zakupy.biedronka.pl/dw/image/v2/BKFJ_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw2fd1e73c/images/hi-res/31AAF09982A72A2B2506B58CDC641EB9.jpg?sw=500&sh=500&sm=fit",
     "image_file": "biedronka_7b222ad7b6b6.webp"
+  },
+  {
+    "product_key": "butter",
+    "name": "Masło ekstra 82% Krasula 200 g",
+    "store": "Dino",
+    "old_price": 4.99,
+    "new_price": 3.99,
+    "promo_text": "przy zakupie 2 szt.",
+    "min_quantity": 2,
+    "valid_until": "",
+    "pack": "200 g",
+    "image": "https://api.marketdino.pl/media/filer_public_thumbnails/filer_public/48/a9/48a9addd-60fa-4798-b5d6-ccc14b8f96aa/tlo-kafelka-04.png__800x1300_ALIAS-desktop_group_banner_format-WEBP_subsampling-2.webp?v=1",
+    "image_file": "dino_67af88e6d6f9.webp"
   },
   {
     "product_key": "cottage_cheese",
@@ -1759,6 +1902,45 @@
     "image_file": "biedronka_c0b47da75b3f.webp"
   },
   {
+    "product_key": "hard_cheese",
+    "name": "Ser Serenada salami Spomlek plastry 250 g",
+    "store": "Dino",
+    "old_price": 9.99,
+    "new_price": 7.99,
+    "promo_text": "przy zakupie 2 szt.",
+    "min_quantity": 2,
+    "valid_until": "",
+    "pack": "250 g",
+    "image": "https://api.marketdino.pl/media/filer_public_thumbnails/filer_public/ce/ce/cecea004-be3b-4477-b0a7-58d14009cfd7/tlo-kafelka-02.png__800x1300_ALIAS-desktop_group_banner_format-WEBP_subsampling-2.webp?v=1",
+    "image_file": "dino_22c3666aa11e.webp"
+  },
+  {
+    "product_key": "cauliflower",
+    "name": "Kalafior szt",
+    "store": "Dino",
+    "old_price": 9.99,
+    "new_price": 7.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "",
+    "image": "https://api.marketdino.pl/media/filer_public/6f/11/6f11d170-ccb6-45dc-aa9a-17bfe567b43b/291055.png?v=1",
+    "image_file": "dino_15ca431dea71.webp"
+  },
+  {
+    "product_key": "noodles",
+    "name": "Makaron bezjajeczny nitka z kurku Polski Ekmak 2kg",
+    "store": "Dino",
+    "old_price": 9.99,
+    "new_price": 7.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "",
+    "image": "https://api.marketdino.pl/media/filer_public/a6/9b/a69bd717-77df-4855-8d8b-1ac45dcd5bf4/5904072500145.png?v=1",
+    "image_file": "dino_3ee311b5e490.webp"
+  },
+  {
     "product_key": "white_fish",
     "name": "Filety z mintaja bez skóry Fiske, 475 g",
     "store": "Biedronka",
@@ -1807,6 +1989,19 @@
     "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/6ed7e9b3-b981-4142-b248-0e10d920ed37/500x500.jpg",
     "image_file": "auchan_00073136.webp",
     "valid_until": ""
+  },
+  {
+    "product_key": "kielbasa",
+    "name": "Kiełbasa Biesiadna",
+    "store": "Dino",
+    "old_price": 15.99,
+    "new_price": 12.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "",
+    "image": "https://api.marketdino.pl/media/filer_public/43/21/43219f4e-40cc-486d-8a7e-90bdee69fde9/kielbasa_biesiadna_73874_pop_copy.webp?v=1",
+    "image_file": "dino_caae66ff40b4.webp"
   },
   {
     "product_key": "chicken_thigh",
@@ -2080,6 +2275,45 @@
     "image_file": ""
   },
   {
+    "product_key": "pasta",
+    "name": "za szt. Makaron tortellini z boczkiem wędzonym Bonta 250g",
+    "store": "Dino",
+    "old_price": 5.29,
+    "new_price": 4.45,
+    "promo_text": "przy zakupie 2 szt.",
+    "min_quantity": 2,
+    "valid_until": "",
+    "pack": "Makaron tortellini z boczkiem wędzonym Bonta 250g",
+    "image": "https://api.marketdino.pl/media/filer_public/e2/ae/e2aedd38-c06a-4c32-be17-91f32313515a/5905669577274_1.png?v=1",
+    "image_file": "dino_2fa10c0c269d.webp"
+  },
+  {
+    "product_key": "pork_chop",
+    "name": "Schab wieprzowy z kością, schłodzony",
+    "store": "Dino",
+    "old_price": 12.99,
+    "new_price": 10.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "",
+    "image": "https://api.marketdino.pl/media/filer_public/86/5b/865b0e69-4c6d-4d15-9a7f-270785731a8a/schab_z_koscia_72993_1_copy.webp?v=1",
+    "image_file": "dino_4bda8f974730.webp"
+  },
+  {
+    "product_key": "rice",
+    "name": "Ryż jaśminowy Kuchnia Smaku 4x100g",
+    "store": "Dino",
+    "old_price": 3.49,
+    "new_price": 2.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "",
+    "image": "https://api.marketdino.pl/media/filer_public/02/43/0243806e-7b30-4591-8d8b-2f672b278ea0/5901912622241_01-min.jpg?v=1",
+    "image_file": "dino_0e845f8edaaa.webp"
+  },
+  {
     "product_key": "potatoes",
     "name": "Ziemniaczki Mr. Potato, 750 g",
     "store": "Biedronka",
@@ -2286,6 +2520,19 @@
     "pack": "410 g",
     "image": "",
     "image_file": ""
+  },
+  {
+    "product_key": "pork_neck",
+    "name": "Łopatka wieprzowa bez kości, schłodzona",
+    "store": "Dino",
+    "old_price": 14.99,
+    "new_price": 13.49,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "",
+    "image": "https://api.marketdino.pl/media/filer_public/55/99/55992c00-b5e9-497b-8b9e-747d579714c9/lopatka_25_styczen72927_1_copy.webp?v=1",
+    "image_file": "dino_2b4be6edca12.webp"
   },
   {
     "product_key": "shrimp",

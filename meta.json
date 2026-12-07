@@ -1,10 +1,11 @@
 {
-  "updated_at": "2026-12-07T21:24:43+00:00",
-  "deals": 180,
-  "photos": 66,
+  "updated_at": "2026-12-07T21:46:06+00:00",
+  "deals": 199,
+  "photos": 84,
   "stores": [
     "Auchan",
     "Biedronka",
+    "Dino",
     "Lidl"
   ]
 }
