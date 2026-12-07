@@ -62,7 +62,7 @@
     "valid_until": "07.12–09.12",
     "pack": "1,5 kg",
     "image": "https://www.lidl.pl/assets/gcpccd9feb8471c4a5d950bb420b9fdf0a2.png",
-    "image_file": "lidl_11437091.webp"
+    "image_file": ""
   },
   {
     "product_key": "milk",
@@ -102,6 +102,19 @@
     "pack": "1 kg",
     "image": "",
     "image_file": ""
+  },
+  {
+    "product_key": "eggs",
+    "name": "WESOŁY KURNIK Jaja ściółkowe L",
+    "store": "Aldi",
+    "old_price": 11.49,
+    "new_price": 5.69,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "opak. 10 szt.",
+    "image": "https://prd.an-pcm.com/dam/products/04_dairy/04-55_eggs/04-55-01_fresh-eggs/pl/41980001/0/41980001-0-1-JAJA_%C5%9ACI%C3%93%C5%81KOWE_10L_WESO%C5%81Y_KURNIK.png",
+    "image_file": "aldi_a5e642fbc6ee.webp"
   },
   {
     "product_key": "flour",
@@ -169,30 +182,17 @@
     "image_file": ""
   },
   {
-    "product_key": "sausage",
-    "name": "CENA BEZ PROMOCJI Kiełbasa Jak Słoikowa 280g",
-    "store": "Dino",
-    "old_price": 5.99,
-    "new_price": 2.99,
-    "promo_text": "przy zakupie 2 szt.",
-    "min_quantity": 2,
-    "valid_until": "",
-    "pack": "Kiełbasa Jak Słoikowa 280g",
-    "image": "",
-    "image_file": ""
-  },
-  {
-    "product_key": "banana",
-    "name": "Banan kg",
-    "store": "Dino",
-    "old_price": 6.99,
-    "new_price": 3.49,
+    "product_key": "ground_mixed",
+    "name": "MIĘSNE SPECJAŁY Mięso mielone wieprzowo-wołowe",
+    "store": "Aldi",
+    "old_price": 13.99,
+    "new_price": 6.99,
     "promo_text": "",
     "min_quantity": 1,
     "valid_until": "",
-    "pack": "",
-    "image": "https://api.marketdino.pl/media/filer_public/51/49/5149da7b-9ce8-4819-8da3-4cb9efe4f50c/banany_3.png?v=1",
-    "image_file": "dino_c2a41db67c64.webp"
+    "pack": "opak. 400 g",
+    "image": "https://prd.an-pcm.com/dam/products/06_fresh-meat-fish/06-68_fresh-pork/06-68-05_fresh-ground-meat-pork/pl/37980001/0/37980001-0-4-MI%C4%98SO_MIELONE_WIEPRZ._WO%C5%81OWE_400G.png",
+    "image_file": "aldi_b7c60d9f9e78.webp"
   },
   {
     "product_key": "bell_pepper",
@@ -504,7 +504,7 @@
     "valid_until": "07.12–09.12",
     "pack": "1 szt.",
     "image": "https://www.lidl.pl/assets/gcpeb805891366c44be80ea427dd470ba76.png",
-    "image_file": "lidl_11151017.webp"
+    "image_file": ""
   },
   {
     "product_key": "bacon",
@@ -518,6 +518,19 @@
     "pack": "kg",
     "image": "",
     "image_file": ""
+  },
+  {
+    "product_key": "hard_cheese",
+    "name": "Ser Złoty Mazur",
+    "store": "Aldi",
+    "old_price": 16.99,
+    "new_price": 9.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "opak. 400 g",
+    "image": "https://prd.an-pcm.com/dam/products/04_dairy/04-84_cheese-cheese-alternatives/04-84-09_sliced-cheese/pl/18880001/0/18880001-0-1-SER_Z%C5%81OTY_MAZUR_PLASTRY_400G.png",
+    "image_file": "aldi_80ebe83de966.webp"
   },
   {
     "product_key": "apple",
@@ -595,7 +608,7 @@
     "valid_until": "07.12–09.12",
     "pack": "1 kg",
     "image": "https://www.lidl.pl/assets/gcp1137e78f5b4c4cf19f8a04da625b04de.png",
-    "image_file": "lidl_11432037.webp"
+    "image_file": ""
   },
   {
     "product_key": "chicken_breast",
@@ -663,6 +676,19 @@
     "image_file": "biedronka_900334a953dd.webp"
   },
   {
+    "product_key": "tomato",
+    "name": "Pomidory mięsiste",
+    "store": "Aldi",
+    "old_price": 15.99,
+    "new_price": 9.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "",
+    "image": "https://prd.an-pcm.com/dam/products/08_fruits-vegetables/08-38_vegetables/08-38-03_tomatoes/pl/61690000/0/61690000-0-2-POMIDOR_MI%C4%98SISTY_KG.png",
+    "image_file": "aldi_c4297d89cf72.webp"
+  },
+  {
     "product_key": "couscous",
     "name": "Kasza kuskus Plony Natury 300 g",
     "store": "Biedronka",
@@ -687,6 +713,19 @@
     "pack": "1 kg",
     "image": "https://api.marketdino.pl/media/filer_public_thumbnails/filer_public/bb/88/bb88bdbf-bf26-4598-a175-cfe36a0999f8/tlo-kafelka-01.png__800x1300_ALIAS-desktop_group_banner_format-WEBP_subsampling-2.webp?v=1",
     "image_file": "dino_efeadcf695bc.webp"
+  },
+  {
+    "product_key": "ham",
+    "name": "Szynka konserwowa",
+    "store": "Aldi",
+    "old_price": 15.59,
+    "new_price": 9.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "puszka 455 g",
+    "image": "https://prd.an-pcm.com/dam/products/09_pantry/09-82_canned-meats-fish/09-82-02_canned-meats/pl/15460000/0/15460000-0-1-KRAKUS_SZYNKA_KONSERWOWA_455G.png",
+    "image_file": "aldi_16c959640381.webp"
   },
   {
     "product_key": "hard_cheese",
@@ -780,6 +819,19 @@
     "image_file": ""
   },
   {
+    "product_key": "butter",
+    "name": "MLEKOVITA Masło polskie extra",
+    "store": "Aldi",
+    "old_price": 5.99,
+    "new_price": 3.99,
+    "promo_text": "przy zakupie 2 szt.",
+    "min_quantity": 2,
+    "valid_until": "",
+    "pack": "opak. 200 g",
+    "image": "https://prd.an-pcm.com/dam/products/04_dairy/04-83_milk-cream-butter/04-83-04_butter-animal-fats/pl/80134030000/0/80134030000-0-1-MLEKOVITA_MAS%C5%81O_EKSTRA_200G.jpg",
+    "image_file": "aldi_ee94c598cd93.webp"
+  },
+  {
     "product_key": "canned_beans",
     "name": "Fasola biała gotowana, 450/300 g",
     "store": "Biedronka",
@@ -829,7 +881,7 @@
     "valid_until": "07.12–12.12",
     "pack": "1 kg",
     "image": "https://www.lidl.pl/assets/gcpc87b7609e7cb4622aa93f29b5ee849e3.png",
-    "image_file": "lidl_11431673.webp"
+    "image_file": ""
   },
   {
     "product_key": "berries",
@@ -922,19 +974,6 @@
     "valid_until": ""
   },
   {
-    "product_key": "sausage",
-    "name": "Kabanosy wyborowe",
-    "store": "Dino",
-    "old_price": 43.99,
-    "new_price": 29.99,
-    "promo_text": "",
-    "min_quantity": 1,
-    "valid_until": "",
-    "pack": "",
-    "image": "https://api.marketdino.pl/media/filer_public/84/90/84906a3e-d71e-4d22-a00e-da317c3225c0/kabanosy_wyborowe_74220_copy.webp?v=1",
-    "image_file": "dino_9bc0e3d44f32.webp"
-  },
-  {
     "product_key": "milk",
     "name": "za szt. Mleko spożywcze świeże 2% Krasula 1l",
     "store": "Dino",
@@ -984,7 +1023,7 @@
     "valid_until": "07.12–09.12",
     "pack": "500 g",
     "image": "https://www.lidl.pl/assets/gcp842c17555523497a9cb68fd52f980867.png",
-    "image_file": "lidl_11408051.webp"
+    "image_file": ""
   },
   {
     "product_key": "butter",
@@ -1075,6 +1114,19 @@
     "pack": "93.27 zł/kg",
     "image": "",
     "image_file": ""
+  },
+  {
+    "product_key": "honey",
+    "name": "Grandessa Miód wielokwiatowy nektarowy",
+    "store": "Aldi",
+    "old_price": 19.99,
+    "new_price": 13.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "słoik 1 kg",
+    "image": "https://prd.an-pcm.com/dam/products/03_breakfast/03-53_jams-spreads/03-53-02_honey/pl/29130000/0/29130000-0-3-GRANDESSA_MI%C3%93D_WIELOKWIATOWY_1KG.png",
+    "image_file": "aldi_16f1e7bd3081.webp"
   },
   {
     "product_key": "frozen_vegetables",
@@ -1200,7 +1252,7 @@
     "valid_until": "07.12–13.12",
     "pack": "100 g",
     "image": "https://www.lidl.pl/assets/gcpa756bd22fbdc46938f6617597723856a.png",
-    "image_file": "lidl_11006115.webp"
+    "image_file": ""
   },
   {
     "product_key": "salmon",
@@ -1411,6 +1463,32 @@
     "image_file": "biedronka_96592ce44ae1.webp"
   },
   {
+    "product_key": "herbs_fresh",
+    "name": "Natka pietruszki 60g szt",
+    "store": "Dino",
+    "old_price": 3.99,
+    "new_price": 2.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "",
+    "image": "https://api.marketdino.pl/media/filer_public/5a/ed/5aede4b4-9059-47e8-915f-44f490bbfa10/291788.webp?v=1",
+    "image_file": "dino_14183e75a268.webp"
+  },
+  {
+    "product_key": "bacon",
+    "name": "WĘDLINIARNIA PREMIUM Boczek rolowany pieczony",
+    "store": "Aldi",
+    "old_price": 39.9,
+    "new_price": 29.9,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "",
+    "image": "https://prd.an-pcm.com/dam/products/05_chilled-convenience/05-69_chilled-processed-meat/05-69-11_bacon-uncooked-ham/pl/36140002/0/36140002-0-1-BOCZEK_ROLOWANY_PIECZONY_KG.png",
+    "image_file": "aldi_8780f061b1ed.webp"
+  },
+  {
     "product_key": "salmon",
     "name": "Świeży filet z łososia atlantyckiego Marinero",
     "store": "Biedronka",
@@ -1448,6 +1526,19 @@
     "pack": "400 g",
     "image": "https://zakupy.biedronka.pl/dw/image/v2/BKFJ_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw16bf296d/images/hi-res/F7057CD45AB0AA9D5AC8846F04DD0709.jpg?sw=500&sh=500&sm=fit",
     "image_file": "biedronka_52d157447e7c.webp"
+  },
+  {
+    "product_key": "chicken_breast",
+    "name": "MIĘSNE SPECJAŁY Polędwiczki z piersi kurczaka",
+    "store": "Aldi",
+    "old_price": 11.99,
+    "new_price": 8.99,
+    "promo_text": "przy zakupie 2 szt.",
+    "min_quantity": 2,
+    "valid_until": "",
+    "pack": "opak. 400 g - 400 g",
+    "image": "https://prd.an-pcm.com/dam/products/06_fresh-meat-fish/06-67_fresh-poultry/06-67-01_fresh-chicken/pl/78200001/0/78200001-0-3-POL%C4%98DWICZKI_Z_PIERSI_KURCZAKA%2C_400G.png",
+    "image_file": "aldi_774fcd2acafb.webp"
   },
   {
     "product_key": "avocado",
@@ -1523,7 +1614,7 @@
     "valid_until": "07.12–13.12",
     "pack": "100 g",
     "image": "https://www.lidl.pl/assets/gcp8ee1d6ae51404473ab0c905dff7449b1.png",
-    "image_file": "lidl_11438174.webp"
+    "image_file": ""
   },
   {
     "product_key": "white_fish",
@@ -1550,6 +1641,19 @@
     "pack": "18.90 zł/kg",
     "image": "",
     "image_file": ""
+  },
+  {
+    "product_key": "orange",
+    "name": "Mandarynki",
+    "store": "Aldi",
+    "old_price": 24.99,
+    "new_price": 18.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "opak. 2,3 kg",
+    "image": "https://prd.an-pcm.com/dam/products/08_fruits-vegetables/08-58_fruits/08-58-06_citrus/pl/62230000/0/62230000-0-4-MANDARYNKI_PAK.2%2C3_KG.png",
+    "image_file": "aldi_e21346a1996e.webp"
   },
   {
     "product_key": "potatoes",
@@ -1717,7 +1821,7 @@
     "valid_until": "07.12–09.12",
     "pack": "1 kg",
     "image": "https://www.lidl.pl/assets/gcpcad34bba193a44e8b8d378ba6f321957.png",
-    "image_file": "lidl_11408476.webp"
+    "image_file": ""
   },
   {
     "product_key": "hard_cheese",
@@ -1795,7 +1899,7 @@
     "valid_until": "07.12–09.12",
     "pack": "1 kg",
     "image": "https://www.lidl.pl/assets/gcpa3793dd05a264fb7aefc080737c99106.png",
-    "image_file": "lidl_11029663.webp"
+    "image_file": ""
   },
   {
     "product_key": "yogurt",
@@ -1915,19 +2019,6 @@
     "image_file": "dino_22c3666aa11e.webp"
   },
   {
-    "product_key": "cauliflower",
-    "name": "Kalafior szt",
-    "store": "Dino",
-    "old_price": 9.99,
-    "new_price": 7.99,
-    "promo_text": "",
-    "min_quantity": 1,
-    "valid_until": "",
-    "pack": "",
-    "image": "https://api.marketdino.pl/media/filer_public/6f/11/6f11d170-ccb6-45dc-aa9a-17bfe567b43b/291055.png?v=1",
-    "image_file": "dino_15ca431dea71.webp"
-  },
-  {
     "product_key": "noodles",
     "name": "Makaron bezjajeczny nitka z kurku Polski Ekmak 2kg",
     "store": "Dino",
@@ -1991,8 +2082,8 @@
     "valid_until": ""
   },
   {
-    "product_key": "kielbasa",
-    "name": "Kiełbasa Biesiadna",
+    "product_key": "berries",
+    "name": "Malina 200g szt",
     "store": "Dino",
     "old_price": 15.99,
     "new_price": 12.99,
@@ -2000,8 +2091,8 @@
     "min_quantity": 1,
     "valid_until": "",
     "pack": "",
-    "image": "https://api.marketdino.pl/media/filer_public/43/21/43219f4e-40cc-486d-8a7e-90bdee69fde9/kielbasa_biesiadna_73874_pop_copy.webp?v=1",
-    "image_file": "dino_caae66ff40b4.webp"
+    "image": "https://api.marketdino.pl/media/filer_public/3c/47/3c47ebf3-7b80-4757-8f30-d02ad0460a1f/malina_200g.png?v=1",
+    "image_file": "dino_0439672f24e5.webp"
   },
   {
     "product_key": "chicken_thigh",
@@ -2143,6 +2234,19 @@
     "pack": "6.99 zł/kg",
     "image": "",
     "image_file": ""
+  },
+  {
+    "product_key": "beetroot",
+    "name": "All Seasons Buraczki wiórki",
+    "store": "Aldi",
+    "old_price": 3.59,
+    "new_price": 2.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "słoik 500 g",
+    "image": "https://prd.an-pcm.com/dam/products/09_pantry/09-47_canned-food/09-47-02_canned-vegetables/pl/51300001/0/51300001-0-2-ALL_SEASONS_BURACZKI_WI%C3%93RKI_500G.png",
+    "image_file": "aldi_91cce87000c9.webp"
   },
   {
     "product_key": "ham",
@@ -2301,6 +2405,45 @@
     "image_file": "dino_4bda8f974730.webp"
   },
   {
+    "product_key": "corn_canned",
+    "name": "All Seasons Kukurydza",
+    "store": "Aldi",
+    "old_price": 3.99,
+    "new_price": 3.39,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "Puszka 340 g",
+    "image": "https://prd.an-pcm.com/dam/products/09_pantry/09-47_canned-food/09-47-02_canned-vegetables/pl/40360000/0/40360000-0-1-ALL_SEASONS_KUKURYDZA_340G_PUSZKA.png",
+    "image_file": "aldi_946f94eea8c4.webp"
+  },
+  {
+    "product_key": "mushrooms",
+    "name": "All Seasons Grzyby marynowane",
+    "store": "Aldi",
+    "old_price": 9.99,
+    "new_price": 8.49,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "słoik 280 g",
+    "image": "https://prd.an-pcm.com/dam/products/09_pantry/09-47_canned-food/09-47-04_canned-mushrooms/pl/8760001/0/8760001-0-1-ALL_SEASONS_GRZYBY_MARYNOWANE_280G.png",
+    "image_file": "aldi_4c5f6b3dbdad.webp"
+  },
+  {
+    "product_key": "berries",
+    "name": "Borówki amerykańskie",
+    "store": "Aldi",
+    "old_price": 19.99,
+    "new_price": 16.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "opak. 300 g",
+    "image": "https://prd.an-pcm.com/dam/products/08_fruits-vegetables/08-58_fruits/08-58-04_berries/pl/82740002/0/62080000-0-3-BOR%C3%93WKA_AMERYKA%C5%83SKA_125G.png",
+    "image_file": "aldi_c301599bc32b.webp"
+  },
+  {
     "product_key": "rice",
     "name": "Ryż jaśminowy Kuchnia Smaku 4x100g",
     "store": "Dino",
@@ -2312,6 +2455,58 @@
     "pack": "",
     "image": "https://api.marketdino.pl/media/filer_public/02/43/0243806e-7b30-4591-8d8b-2f672b278ea0/5901912622241_01-min.jpg?v=1",
     "image_file": "dino_0e845f8edaaa.webp"
+  },
+  {
+    "product_key": "bell_pepper",
+    "name": "All Seasons Papryka konserwowa",
+    "store": "Aldi",
+    "old_price": 6.99,
+    "new_price": 5.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "słoik 650 g",
+    "image": "https://prd.an-pcm.com/dam/products/09_pantry/09-47_canned-food/09-47-03_pickled-vegetables/pl/30870003/0/30870003-0-1-ALL.SEAS_PAPRYKA_KONSERWOWA_650_G.png",
+    "image_file": "aldi_c5f44a6eab70.webp"
+  },
+  {
+    "product_key": "chicken_breast",
+    "name": "Filet z piersi kurczaka świeży klasa A",
+    "store": "Dino",
+    "old_price": 20.99,
+    "new_price": 17.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "",
+    "image": "https://api.marketdino.pl/media/filer_public/f7/2d/f72d2abe-e17c-45fc-9228-138ed9abc971/filet_z_kurczaka_73515_copy.webp?v=1",
+    "image_file": "dino_dcf96e4e915d.webp"
+  },
+  {
+    "product_key": "kielbasa",
+    "name": "Kiełbasa Zwyczajna",
+    "store": "Dino",
+    "old_price": 20.99,
+    "new_price": 17.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "",
+    "image": "https://api.marketdino.pl/media/filer_public/84/89/8489839f-fd37-44c4-80d2-8eaf53179491/kielbasa_zwyczajna_73926_1_copy.webp?v=1",
+    "image_file": "dino_a06fc5ce6119.webp"
+  },
+  {
+    "product_key": "salami",
+    "name": "Salami Rogal",
+    "store": "Dino",
+    "old_price": 38.49,
+    "new_price": 32.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "",
+    "image": "https://api.marketdino.pl/media/filer_public/51/00/5100a568-49ca-466e-b497-d2abf71192cf/bankietowe_salami_rogal_74275_copy.webp?v=1",
+    "image_file": "dino_a3127fe60d83.webp"
   },
   {
     "product_key": "potatoes",
@@ -2533,6 +2728,19 @@
     "pack": "",
     "image": "https://api.marketdino.pl/media/filer_public/55/99/55992c00-b5e9-497b-8b9e-747d579714c9/lopatka_25_styczen72927_1_copy.webp?v=1",
     "image_file": "dino_2b4be6edca12.webp"
+  },
+  {
+    "product_key": "turkey",
+    "name": "Skrzydło z indyka bez lotki świeże klasa A",
+    "store": "Dino",
+    "old_price": 14.99,
+    "new_price": 13.49,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "",
+    "image": "https://api.marketdino.pl/media/filer_public/02/29/0229f8ba-bdcb-4944-8038-882e7d59a1b1/skrzydlo_z_indyka_bez_lotki_73370_copy.webp?v=1",
+    "image_file": "dino_9347963bbe95.webp"
   },
   {
     "product_key": "shrimp",
