@@ -1,5 +1,18 @@
 [
   {
+    "product_key": "potatoes",
+    "name": "Ziemniak worek 3 kg",
+    "store": "Netto",
+    "old_price": 11.99,
+    "new_price": 3.99,
+    "promo_text": "Produkt polski",
+    "min_quantity": 1,
+    "valid_until": "6.12–13.12.2026",
+    "pack": "1.33/1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "pork_neck",
     "name": "Łopatka wieprzowa bez kości pakowana próżniowo Kraina Mięs",
     "store": "Biedronka",
@@ -9,6 +22,58 @@
     "min_quantity": 1,
     "valid_until": "03.12-06.12",
     "pack": "1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "cottage_cheese",
+    "name": "Twaróg sernikowy PRÉSIDENT w wiaderku 1 kg",
+    "store": "Carrefour",
+    "old_price": 18.39,
+    "new_price": 6.99,
+    "promo_text": "z apką Mój Carrefour, Kartą Seniora lub Kartą PAYBACK",
+    "min_quantity": 1,
+    "valid_until": "7.12-9.12.2026",
+    "pack": "szt.",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "white_fish",
+    "name": "Karp świeży płat 100 g",
+    "store": "Kaufland",
+    "old_price": 6.49,
+    "new_price": 2.49,
+    "promo_text": "-61%",
+    "min_quantity": 1,
+    "valid_until": "7.12-9.12",
+    "pack": "100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "orange",
+    "name": "Mandarynka luz 1 kg",
+    "store": "Netto",
+    "old_price": 9.99,
+    "new_price": 3.99,
+    "promo_text": "60% taniej",
+    "min_quantity": 1,
+    "valid_until": "od 6.12 do 9.12.2026",
+    "pack": "1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "lemon",
+    "name": "Cytryna luz 1 kg",
+    "store": "Netto",
+    "old_price": 11.99,
+    "new_price": 4.99,
+    "promo_text": "58% taniej",
+    "min_quantity": 1,
+    "valid_until": "7.12-9.12",
+    "pack": "",
     "image": "",
     "image_file": ""
   },
@@ -62,7 +127,7 @@
     "valid_until": "07.12–09.12",
     "pack": "1,5 kg",
     "image": "https://www.lidl.pl/assets/gcpccd9feb8471c4a5d950bb420b9fdf0a2.png",
-    "image_file": ""
+    "image_file": "lidl_11437091.webp"
   },
   {
     "product_key": "milk",
@@ -78,6 +143,32 @@
     "image_file": "biedronka_f15fa147c264.webp"
   },
   {
+    "product_key": "yogurt",
+    "name": "Skyr PRÉSIDENT, 1 kg, różne rodzaje",
+    "store": "Carrefour",
+    "old_price": 23.99,
+    "new_price": 10.99,
+    "promo_text": "54% taniej",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "cherry_tomato",
+    "name": "Pomidory rzymskie mini 500 g opakowanie",
+    "store": "Kaufland",
+    "old_price": 16.99,
+    "new_price": 7.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "3.12–9.12",
+    "pack": "",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "chicken_thigh",
     "name": "Świeża ćwiartka kurczaka pakowana próżniowo Kraina Mięs",
     "store": "Biedronka",
@@ -91,6 +182,19 @@
     "image_file": ""
   },
   {
+    "product_key": "carrot",
+    "name": "Marchew worek 3 kg",
+    "store": "Netto",
+    "old_price": 11.95,
+    "new_price": 5.69,
+    "promo_text": "Produkt polski",
+    "min_quantity": 1,
+    "valid_until": "6.12–13.12.2026",
+    "pack": "1.90/1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "cottage_cheese",
     "name": "Twaróg sernikowy Président 1 kg",
     "store": "Biedronka",
@@ -100,6 +204,45 @@
     "min_quantity": 1,
     "valid_until": "3.12-6.12",
     "pack": "1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "cherry_tomato",
+    "name": "Pomidor koktajlowy 500 g, 1 opak.",
+    "store": "Netto",
+    "old_price": 16.59,
+    "new_price": 7.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "6.12–13.12.2026",
+    "pack": "15.98/1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "onion",
+    "name": "Cebula siatka 3 kg",
+    "store": "Netto",
+    "old_price": 14.35,
+    "new_price": 6.99,
+    "promo_text": "Produkt polski",
+    "min_quantity": 1,
+    "valid_until": "6.12–13.12.2026",
+    "pack": "2.33/1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "beetroot",
+    "name": "Burak czerwony worek 3 kg",
+    "store": "Netto",
+    "old_price": 11.49,
+    "new_price": 5.69,
+    "promo_text": "Produkt polski",
+    "min_quantity": 1,
+    "valid_until": "6.12–13.12.2026",
+    "pack": "1.90/1 kg",
     "image": "",
     "image_file": ""
   },
@@ -156,6 +299,19 @@
     "image_file": ""
   },
   {
+    "product_key": "carrot",
+    "name": "Polska marchew luzem 1 kg",
+    "store": "Kaufland",
+    "old_price": 3.99,
+    "new_price": 1.99,
+    "promo_text": "50% taniej, produkt polski",
+    "min_quantity": 1,
+    "valid_until": "od poniedziałku 7.12",
+    "pack": "1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "butter",
     "name": "Masło Ekstra z Polskiej Mleczarni, 200 g lub Masło ekstra Polmlek, 200 g",
     "store": "Biedronka",
@@ -178,6 +334,19 @@
     "min_quantity": 1,
     "valid_until": "7.12-9.12",
     "pack": "opak.",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "orange",
+    "name": "Pomarańcze CARREFOUR",
+    "store": "Carrefour",
+    "old_price": 6.99,
+    "new_price": 3.49,
+    "promo_text": "z apką Mój Carrefour, Kartą Seniora lub Kartą PAYBACK",
+    "min_quantity": 1,
+    "valid_until": "7.12-9.12.2026",
+    "pack": "kg",
     "image": "",
     "image_file": ""
   },
@@ -312,6 +481,19 @@
     "image_file": ""
   },
   {
+    "product_key": "salmon",
+    "name": "Łosoś wędzony na gorąco SIMPL, kawałki, 200 g, różne rodzaje",
+    "store": "Carrefour",
+    "old_price": 14.5,
+    "new_price": 7.26,
+    "promo_text": "1+1 za 1 gr, przy zakupie 2 opak.",
+    "min_quantity": 2,
+    "valid_until": "",
+    "pack": "3.63/100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "avocado",
     "name": "Awokado Hass, szt.",
     "store": "Biedronka",
@@ -403,6 +585,19 @@
     "image_file": "biedronka_e6c8060b801f.webp"
   },
   {
+    "product_key": "hard_cheese",
+    "name": "HOCHLAND Ser żółty w plastrach, różne rodzaje 135 g opakowanie",
+    "store": "Kaufland",
+    "old_price": 7.49,
+    "new_price": 3.99,
+    "promo_text": "przy zakupie 2 opak.",
+    "min_quantity": 2,
+    "valid_until": "od czwartku 3.12",
+    "pack": "1 kg 29,56",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "kielbasa",
     "name": "Kiełbasa Podwawelska Kraina Wędlin",
     "store": "Biedronka",
@@ -442,6 +637,32 @@
     "image_file": ""
   },
   {
+    "product_key": "mushrooms",
+    "name": "Grzyby suszone, krojone CARREFOUR 20 g (borowiki, podgrzybki)",
+    "store": "Carrefour",
+    "old_price": 8.99,
+    "new_price": 4.99,
+    "promo_text": "44% taniej, z apką Mój Carrefour, Kartą Seniora lub Kartą PAYBACK, cena za opakowanie",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "24.95 PLN/100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "tomato",
+    "name": "Pomidor podłużny CARREFOUR 500 g",
+    "store": "Carrefour",
+    "old_price": 8.99,
+    "new_price": 4.99,
+    "promo_text": "z apką Mój Carrefour, Kartą Seniora lub Kartą PAYBACK",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "opak.",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "orange",
     "name": "Klementynki w worku jutowym, opak. 1,5 kg",
     "store": "Biedronka",
@@ -451,6 +672,32 @@
     "min_quantity": 1,
     "valid_until": "04.12-06.12",
     "pack": "1,5 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "herring",
+    "name": "Filety śledziowe a'la matjas klasyczne Lisner 750 g",
+    "store": "Netto",
+    "old_price": 26.99,
+    "new_price": 14.99,
+    "promo_text": "44% TANIEJ",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "19.99/1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "ham",
+    "name": "Szynka wieprzowa bez kości 1 kg",
+    "store": "Kaufland",
+    "old_price": 17.89,
+    "new_price": 9.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "3.12–9.12",
+    "pack": "",
     "image": "",
     "image_file": ""
   },
@@ -468,6 +715,19 @@
     "image_file": ""
   },
   {
+    "product_key": "pork_neck",
+    "name": "Łopatka wieprzowa* bez kości",
+    "store": "Carrefour",
+    "old_price": 15.99,
+    "new_price": 8.99,
+    "promo_text": "z apką Mój Carrefour, Kartą Seniora lub Kartą PAYBACK",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "parmesan",
     "name": "Ser Grana Padano wiórki Gusto Bello, 100 g",
     "store": "Biedronka",
@@ -479,6 +739,45 @@
     "pack": "76.50 zł/kg",
     "image": "https://zakupy.biedronka.pl/dw/image/v2/BKFJ_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwbd526b99/images/hi-res/26BE71BE73230FC8434CD77438686ED0.jpg?sw=500&sh=500&sm=fit",
     "image_file": "biedronka_11eef87faa22.webp"
+  },
+  {
+    "product_key": "orange",
+    "name": "Pomarańcze luzem 1 kg",
+    "store": "Kaufland",
+    "old_price": 6.99,
+    "new_price": 3.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "3.12–9.12",
+    "pack": "",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "butter",
+    "name": "Masło klarowane*** ŁACIATE 500 g",
+    "store": "Carrefour",
+    "old_price": 27.99,
+    "new_price": 15.99,
+    "promo_text": "42% taniej; z apką Mój Carrefour, Kartą Seniora lub Kartą PAYBACK; cena bez apki/Kart 16.99 zł",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "szt.",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "chicken_breast",
+    "name": "Filet z piersi kurczaka Sztuka Mięsa Mega Paka 1 kg",
+    "store": "Netto",
+    "old_price": 25.99,
+    "new_price": 14.99,
+    "promo_text": "42% taniej, cena promocyjna przy zakupie do 6 kg",
+    "min_quantity": 1,
+    "valid_until": "od 6.12 do 9.12.2026",
+    "pack": "1 kg",
+    "image": "",
+    "image_file": ""
   },
   {
     "product_key": "turkey",
@@ -504,6 +803,32 @@
     "valid_until": "07.12–09.12",
     "pack": "1 szt.",
     "image": "https://www.lidl.pl/assets/gcpeb805891366c44be80ea427dd470ba76.png",
+    "image_file": "lidl_11151017.webp"
+  },
+  {
+    "product_key": "tomato",
+    "name": "Pomidory luzem 1 kg",
+    "store": "Kaufland",
+    "old_price": 11.99,
+    "new_price": 6.99,
+    "promo_text": "41% taniej",
+    "min_quantity": 1,
+    "valid_until": "od poniedziałku 7.12",
+    "pack": "1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "salami",
+    "name": "Fuet CARREFOUR 150 g",
+    "store": "Carrefour",
+    "old_price": 15.39,
+    "new_price": 8.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "opak.",
+    "image": "",
     "image_file": ""
   },
   {
@@ -533,6 +858,19 @@
     "image_file": "aldi_80ebe83de966.webp"
   },
   {
+    "product_key": "turkey",
+    "name": "Filet z indyka*",
+    "store": "Carrefour",
+    "old_price": 33.99,
+    "new_price": 19.99,
+    "promo_text": "z apką Mój Carrefour, Kartą Seniora lub Kartą PAYBACK",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "apple",
     "name": "Jabłko polskie Jonagold na wagę",
     "store": "Biedronka",
@@ -544,6 +882,45 @@
     "pack": "1 kg",
     "image": "https://zakupy.biedronka.pl/dw/image/v2/BKFJ_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw4edf51d3/images/hi-res/BBE2F363324E0BAB0C8CAE17718CA55E.jpg?sw=500&sh=500&sm=fit",
     "image_file": "biedronka_cce23f301844.webp"
+  },
+  {
+    "product_key": "cream_cheese",
+    "name": "Piątnica Twój Smak Serek śmietankowy puszysty, różne rodzaje 150 g",
+    "store": "Kaufland",
+    "old_price": 4.99,
+    "new_price": 2.99,
+    "promo_text": "40% taniej",
+    "min_quantity": 1,
+    "valid_until": "od poniedziałku 7.12",
+    "pack": "1 kg = 19.93",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "cucumber",
+    "name": "Ogórek długi",
+    "store": "Kaufland",
+    "old_price": 4.99,
+    "new_price": 2.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "07.12 - 09.12",
+    "pack": "sztuka",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "cucumber",
+    "name": "Ogórek długi sztuka",
+    "store": "Kaufland",
+    "old_price": 4.99,
+    "new_price": 2.99,
+    "promo_text": "-40%",
+    "min_quantity": 1,
+    "valid_until": "7.12-9.12",
+    "pack": "sztuka",
+    "image": "",
+    "image_file": ""
   },
   {
     "product_key": "dumplings_frozen",
@@ -598,6 +975,45 @@
     "image_file": ""
   },
   {
+    "product_key": "tomato",
+    "name": "Pomidor czerwony luz 1 kg",
+    "store": "Netto",
+    "old_price": 14.99,
+    "new_price": 8.99,
+    "promo_text": "40% taniej",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "honey",
+    "name": "Miód nektarowy wielokwiatowy 2,2 kg",
+    "store": "Netto",
+    "old_price": 41.99,
+    "new_price": 25.19,
+    "promo_text": "40% taniej",
+    "min_quantity": 1,
+    "valid_until": "6.12-13.12.2026 lub do wyczerpania zapasów",
+    "pack": "11.45/1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "corn_canned",
+    "name": "Kukurydza konserwowa Pudliszki 400 g",
+    "store": "Netto",
+    "old_price": 6.65,
+    "new_price": 3.99,
+    "promo_text": "40% taniej",
+    "min_quantity": 1,
+    "valid_until": "6.12-13.12.2026 lub do wyczerpania zapasów",
+    "pack": "9.98/1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "hard_cheese",
     "name": "PILOS Ser edam w plastrach, XXL",
     "store": "Lidl",
@@ -608,7 +1024,7 @@
     "valid_until": "07.12–09.12",
     "pack": "1 kg",
     "image": "https://www.lidl.pl/assets/gcp1137e78f5b4c4cf19f8a04da625b04de.png",
-    "image_file": ""
+    "image_file": "lidl_11432037.webp"
   },
   {
     "product_key": "chicken_breast",
@@ -620,6 +1036,45 @@
     "min_quantity": 1,
     "valid_until": "04.12-06.12",
     "pack": "1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "spaghetti",
+    "name": "Makaron spaghetti Premieur z pomidorami, ze szpinakiem 500 g",
+    "store": "Netto",
+    "old_price": 6.59,
+    "new_price": 3.99,
+    "promo_text": "39% taniej",
+    "min_quantity": 1,
+    "valid_until": "3.12-23.12.2026",
+    "pack": "7.98/1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "mozzarella",
+    "name": "Ser Mozzarella mini, perline Galbani 150 g opakowanie",
+    "store": "Kaufland",
+    "old_price": 8.99,
+    "new_price": 5.49,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "3.12.2026-9.12.2026",
+    "pack": "36.60 PLN/kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "butter",
+    "name": "Margaryna Kasia 250 g",
+    "store": "Netto",
+    "old_price": 5.35,
+    "new_price": 3.29,
+    "promo_text": "38% taniej",
+    "min_quantity": 1,
+    "valid_until": "6.12–13.12.2026",
+    "pack": "13.16/1 kg",
     "image": "",
     "image_file": ""
   },
@@ -663,6 +1118,19 @@
     "image_file": ""
   },
   {
+    "product_key": "bacon",
+    "name": "Boczek wieprzowy bez kości, ze skórą, do pieczenia lub do gotowania z kapustą 1 kg",
+    "store": "Kaufland",
+    "old_price": 20.89,
+    "new_price": 12.99,
+    "promo_text": "stoisko z obsługą",
+    "min_quantity": 1,
+    "valid_until": "od czwartku 3.12",
+    "pack": "",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "mayonnaise",
     "name": "Majonez dekoracyjny Winiary 800 ml",
     "store": "Biedronka",
@@ -676,6 +1144,19 @@
     "image_file": "biedronka_900334a953dd.webp"
   },
   {
+    "product_key": "potatoes",
+    "name": "Polskie ziemniaki SIMPL 4 kg",
+    "store": "Carrefour",
+    "old_price": 7.99,
+    "new_price": 4.99,
+    "promo_text": "z apką Mój Carrefour, Kartą Seniora lub Kartą PAYBACK",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "opak.",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "tomato",
     "name": "Pomidory mięsiste",
     "store": "Aldi",
@@ -687,6 +1168,19 @@
     "pack": "",
     "image": "https://prd.an-pcm.com/dam/products/08_fruits-vegetables/08-38_vegetables/08-38-03_tomatoes/pl/61690000/0/61690000-0-2-POMIDOR_MI%C4%98SISTY_KG.png",
     "image_file": "aldi_c4297d89cf72.webp"
+  },
+  {
+    "product_key": "white_fish",
+    "name": "Filety z morszczuka mrożone* HERRING, KRYMAR 100 g",
+    "store": "Carrefour",
+    "old_price": 2.69,
+    "new_price": 1.69,
+    "promo_text": "z apką Mój Carrefour, Kartą Seniora lub Kartą PAYBACK (bez apki/Kart 1.79 zł)",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "100 g",
+    "image": "",
+    "image_file": ""
   },
   {
     "product_key": "couscous",
@@ -741,6 +1235,58 @@
     "image_file": "biedronka_01785d4b06b3.webp"
   },
   {
+    "product_key": "butter",
+    "name": "Masło Kerrygold 200 g, różne rodzaje",
+    "store": "Carrefour",
+    "old_price": 12.39,
+    "new_price": 7.99,
+    "promo_text": "35% taniej",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "4,00/100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "pork_chop",
+    "name": "Schab z beczki STANISŁAWÓW",
+    "store": "Carrefour",
+    "old_price": 4.48,
+    "new_price": 2.89,
+    "promo_text": "35% taniej",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "bacon",
+    "name": "Boczek wieprzowy Sztuka Mięsa 1 kg",
+    "store": "Netto",
+    "old_price": 16.99,
+    "new_price": 10.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "6.12-13.12.2026",
+    "pack": "1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "milk",
+    "name": "Mleko UHT 3,2% Łowickie Łowicz 1 l",
+    "store": "Netto",
+    "old_price": 3.69,
+    "new_price": 2.39,
+    "promo_text": "przy zakupie 3 szt.",
+    "min_quantity": 3,
+    "valid_until": "7.12-9.12",
+    "pack": "1 l",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "hard_cheese",
     "name": "Ser żółty Edamski Świątowid, 250 g",
     "store": "Biedronka",
@@ -752,6 +1298,19 @@
     "pack": "1 kg = 17.96 zł",
     "image": "https://zakupy.biedronka.pl/dw/image/v2/BKFJ_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw8cdfc186/images/hi-res/27995F19AD13AE62B44D7542529C8326.jpg?sw=500&sh=500&sm=fit",
     "image_file": "biedronka_03599c782c98.webp"
+  },
+  {
+    "product_key": "shrimp",
+    "name": "Krewetki gotowane NORSO bez głowy, opakowanie MAP 250 g",
+    "store": "Carrefour",
+    "old_price": 19.99,
+    "new_price": 12.99,
+    "promo_text": "z apką/Kartami; cena bez apki 13.99",
+    "min_quantity": 1,
+    "valid_until": "7.12-13.12.2026",
+    "pack": "opak.",
+    "image": "",
+    "image_file": ""
   },
   {
     "product_key": "berries",
@@ -780,6 +1339,71 @@
     "image_file": ""
   },
   {
+    "product_key": "cauliflower",
+    "name": "Kalafior 1 szt.",
+    "store": "Netto",
+    "old_price": 12.25,
+    "new_price": 7.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "6.12–13.12.2026",
+    "pack": "1 szt.",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "ham",
+    "name": "KABANOS Szynka krucha 100 g",
+    "store": "Kaufland",
+    "old_price": 4.89,
+    "new_price": 3.19,
+    "promo_text": "stoisko z obsługą",
+    "min_quantity": 1,
+    "valid_until": "od czwartku 3.12",
+    "pack": "",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "bread",
+    "name": "Bułka wieloziarnista pieczona na kamieniu 80 g sztuka",
+    "store": "Kaufland",
+    "old_price": 1.35,
+    "new_price": 0.89,
+    "promo_text": "-34%",
+    "min_quantity": 1,
+    "valid_until": "from Thursday 3.12",
+    "pack": "100 g 1.11 PLN",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "salmon",
+    "name": "Łosoś świeży MOWI filet ze skórą, 2 x 125 g",
+    "store": "Carrefour",
+    "old_price": 37.89,
+    "new_price": 24.99,
+    "promo_text": "z apką/Kartami; cena bez apki 25.99",
+    "min_quantity": 1,
+    "valid_until": "7.12-13.12.2026",
+    "pack": "opak.",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "cottage_cheese",
+    "name": "Piątnica Serek wiejski, różne rodzaje, 150 g",
+    "store": "Kaufland",
+    "old_price": 2.99,
+    "new_price": 1.99,
+    "promo_text": "przy zakupie 3 opakowań",
+    "min_quantity": 3,
+    "valid_until": "03.12.2026-09.12.2026",
+    "pack": "1 kg = 13,27 (przy 3 opak.)",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "herring",
     "name": "Śledzik na raz Lisner, 100 g, różne rodzaje",
     "store": "Biedronka",
@@ -788,6 +1412,32 @@
     "promo_text": "z kartą lub apką Moja Biedronka; 2+1 gratis",
     "min_quantity": 3,
     "valid_until": "03.12-06.12",
+    "pack": "100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "herring",
+    "name": "Sałatka śledziowa z jajkiem O Mamo! Lisner 140 g",
+    "store": "Netto",
+    "old_price": 4.49,
+    "new_price": 2.99,
+    "promo_text": "33% taniej",
+    "min_quantity": 1,
+    "valid_until": "6.12–13.12.2026",
+    "pack": "21.36/1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "ham",
+    "name": "KABANOS Schab śnieżny 100 g",
+    "store": "Kaufland",
+    "old_price": 4.49,
+    "new_price": 2.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "3.12.2026-9.12.2026",
     "pack": "100 g",
     "image": "",
     "image_file": ""
@@ -830,6 +1480,58 @@
     "pack": "opak. 200 g",
     "image": "https://prd.an-pcm.com/dam/products/04_dairy/04-83_milk-cream-butter/04-83-04_butter-animal-fats/pl/80134030000/0/80134030000-0-1-MLEKOVITA_MAS%C5%81O_EKSTRA_200G.jpg",
     "image_file": "aldi_ee94c598cd93.webp"
+  },
+  {
+    "product_key": "cabbage",
+    "name": "K-STĄD TAKIE DOBRE Polska kapusta na gołąbki luzem 1 kg",
+    "store": "Kaufland",
+    "old_price": 5.99,
+    "new_price": 3.99,
+    "promo_text": "33% taniej",
+    "min_quantity": 1,
+    "valid_until": "7.12.2026–9.12.2026",
+    "pack": "1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "bread",
+    "name": "Chleb wiejski 500 g sztuka",
+    "store": "Kaufland",
+    "old_price": 5.99,
+    "new_price": 3.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "od czwartku 3.12",
+    "pack": "100 g = 0.80",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "butter",
+    "name": "ŁACIATE Masło ekstra 200 g opakowanie",
+    "store": "Kaufland",
+    "old_price": 5.99,
+    "new_price": 3.99,
+    "promo_text": "do 8 opak.",
+    "min_quantity": 1,
+    "valid_until": "od czwartku 3.12",
+    "pack": "100 g 2,00",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "lemon",
+    "name": "Cytryny* CARREFOUR 500 g",
+    "store": "Carrefour",
+    "old_price": 5.99,
+    "new_price": 3.99,
+    "promo_text": "z apką/Kartami Mój Carrefour, Kartą Seniora lub Kartą PAYBACK",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "7,98/kg",
+    "image": "",
+    "image_file": ""
   },
   {
     "product_key": "canned_beans",
@@ -881,7 +1583,7 @@
     "valid_until": "07.12–12.12",
     "pack": "1 kg",
     "image": "https://www.lidl.pl/assets/gcpc87b7609e7cb4622aa93f29b5ee849e3.png",
-    "image_file": ""
+    "image_file": "lidl_11431673.webp"
   },
   {
     "product_key": "berries",
@@ -893,6 +1595,19 @@
     "min_quantity": 1,
     "valid_until": "07.12-09.12",
     "pack": "250 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "mushrooms",
+    "name": "Grzyby suszone, krojone CARREFOUR 40 g (borowiki, podgrzybki, miks grzybów)",
+    "store": "Carrefour",
+    "old_price": 14.99,
+    "new_price": 9.99,
+    "promo_text": "33% taniej, z apką Mój Carrefour, Kartą Seniora lub Kartą PAYBACK, cena za opakowanie",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "24.97 PLN/100 g",
     "image": "",
     "image_file": ""
   },
@@ -949,6 +1664,19 @@
     "image_file": ""
   },
   {
+    "product_key": "kielbasa",
+    "name": "Kiełbasa z kija KAROL",
+    "store": "Carrefour",
+    "old_price": 3.7,
+    "new_price": 2.49,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "spaghetti",
     "name": "Makaron spaghetti Barilla 1 kg",
     "store": "Biedronka",
@@ -974,6 +1702,19 @@
     "valid_until": ""
   },
   {
+    "product_key": "hard_cheese",
+    "name": "SERENADA Ser Radamer 100 g",
+    "store": "Kaufland",
+    "old_price": 3.79,
+    "new_price": 2.59,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "od czwartku 3.12",
+    "pack": "",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "milk",
     "name": "za szt. Mleko spożywcze świeże 2% Krasula 1l",
     "store": "Dino",
@@ -985,6 +1726,45 @@
     "pack": "Mleko spożywcze świeże 2% Krasula 1l",
     "image": "https://api.marketdino.pl/media/filer_public/9a/93/9a935f52-4d6b-4072-aceb-6c7e2cc2e7ab/9776.png?v=1",
     "image_file": "dino_77df6639c1c2.webp"
+  },
+  {
+    "product_key": "cucumber",
+    "name": "Ogórek gruntowy luz 1 kg",
+    "store": "Netto",
+    "old_price": 10.15,
+    "new_price": 6.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "6.12–13.12.2026",
+    "pack": "1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "ham",
+    "name": "LUKULLUS Schab bez dodatku E 100 g",
+    "store": "Kaufland",
+    "old_price": 5.79,
+    "new_price": 3.99,
+    "promo_text": "-31%",
+    "min_quantity": 1,
+    "valid_until": "od czwartku 3.12",
+    "pack": "100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "mayonnaise",
+    "name": "Majonez XXL 700 ml słoik",
+    "store": "Kaufland",
+    "old_price": 8.69,
+    "new_price": 5.99,
+    "promo_text": "najniższa cena z 30 dni przed obniżką, -31%",
+    "min_quantity": 1,
+    "valid_until": "od czwartku 3.12",
+    "pack": "100 ml 0.86",
+    "image": "",
+    "image_file": ""
   },
   {
     "product_key": "hard_cheese",
@@ -1001,6 +1781,32 @@
   },
   {
     "product_key": "white_fish",
+    "name": "Mintaj filet bez skóry 100 g",
+    "store": "Kaufland",
+    "old_price": 5.49,
+    "new_price": 3.79,
+    "promo_text": "-30% cena przed obniżką",
+    "min_quantity": 1,
+    "valid_until": "3.12.2026-9.12.2026",
+    "pack": "100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "salami",
+    "name": "Salami białe BELL",
+    "store": "Carrefour",
+    "old_price": 5.19,
+    "new_price": 3.59,
+    "promo_text": "30% taniej",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "white_fish",
     "name": "Świeży karp płat ze skórą Marinero",
     "store": "Biedronka",
     "old_price": 6.49,
@@ -1009,6 +1815,19 @@
     "min_quantity": 1,
     "valid_until": "03.12-06.12",
     "pack": "100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "mayonnaise",
+    "name": "Hellmann's Majonez Original, Babuni 500 ml słoik",
+    "store": "Kaufland",
+    "old_price": 12.99,
+    "new_price": 8.99,
+    "promo_text": "najniższa cena z 30 dni przed obniżką, -30%",
+    "min_quantity": 1,
+    "valid_until": "od czwartku 3.12",
+    "pack": "100 ml 1.80",
     "image": "",
     "image_file": ""
   },
@@ -1023,6 +1842,32 @@
     "valid_until": "07.12–09.12",
     "pack": "500 g",
     "image": "https://www.lidl.pl/assets/gcp842c17555523497a9cb68fd52f980867.png",
+    "image_file": "lidl_11408051.webp"
+  },
+  {
+    "product_key": "eggs",
+    "name": "Jaja od kur z wolnego wybiegu Carrefour, rozm. M, 20 szt.",
+    "store": "Carrefour",
+    "old_price": 22.99,
+    "new_price": 15.99,
+    "promo_text": "z apką Mój Carrefour, Kartą Seniora lub Kartą PAYBACK (bez apki/kart 17.99)",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "opak.",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "salmon",
+    "name": "Łosoś wędzony MOWI, plastry, 100 g",
+    "store": "Carrefour",
+    "old_price": 25.79,
+    "new_price": 17.99,
+    "promo_text": "30% taniej z aplikacją Mój Carrefour, Kartą Seniora lub Kartą PAYBACK",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "",
+    "image": "",
     "image_file": ""
   },
   {
@@ -1052,6 +1897,19 @@
     "image_file": "biedronka_7df870a71a92.webp"
   },
   {
+    "product_key": "salami",
+    "name": "GZELLA Salami z papryką lub w ziołach prowansalskich 100 g",
+    "store": "Kaufland",
+    "old_price": 4.99,
+    "new_price": 3.49,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "3.12.2026-9.12.2026",
+    "pack": "100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "berries",
     "name": "Winogrono mołdawskie na wagę",
     "store": "Biedronka",
@@ -1074,6 +1932,32 @@
     "min_quantity": 1,
     "valid_until": "3.12-6.12",
     "pack": "szt.",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "butter",
+    "name": "Masło duńskie Lurpak klasyczne / lekko solone 200 g",
+    "store": "Netto",
+    "old_price": 9.99,
+    "new_price": 6.99,
+    "promo_text": "30% TANIEJ",
+    "min_quantity": 1,
+    "valid_until": "Od czwartku 3.12 do środy 23.12.2026",
+    "pack": "34,95/1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "sweet_potato",
+    "name": "Bataty",
+    "store": "Carrefour",
+    "old_price": 9.99,
+    "new_price": 6.99,
+    "promo_text": "z apką Mój Carrefour, Kartą Seniora lub Kartą PAYBACK",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "kg",
     "image": "",
     "image_file": ""
   },
@@ -1129,6 +2013,19 @@
     "image_file": "aldi_16f1e7bd3081.webp"
   },
   {
+    "product_key": "cream_cheese",
+    "name": "GALBANI Ser Mascarpone 500 g opakowanie",
+    "store": "Kaufland",
+    "old_price": 19.99,
+    "new_price": 13.99,
+    "promo_text": "-30%",
+    "min_quantity": 1,
+    "valid_until": "od czwartku 3.12",
+    "pack": "(=1 kg 27,98)",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "frozen_vegetables",
     "name": "Frytki karbowane do piekarnika - bezglutenowe Proste Historie 750 g",
     "store": "Auchan",
@@ -1175,6 +2072,32 @@
     "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/66098df2-5233-449c-98e1-6d64ab4179e3/500x500.jpg",
     "image_file": "auchan_00826513.webp",
     "valid_until": ""
+  },
+  {
+    "product_key": "yogurt",
+    "name": "Jogurt naturalny BAKOMA, 370 g",
+    "store": "Carrefour",
+    "old_price": 4.25,
+    "new_price": 2.98,
+    "promo_text": "60% drugi taniej, przy zakupie 2 szt.",
+    "min_quantity": 2,
+    "valid_until": "",
+    "pack": "8.05/kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "white_fish",
+    "name": "Karp cały",
+    "store": "Carrefour",
+    "old_price": 2.69,
+    "new_price": 1.89,
+    "promo_text": "z apką Mój Carrefour, Kartą Seniora lub Kartą PAYBACK",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "100 g",
+    "image": "",
+    "image_file": ""
   },
   {
     "product_key": "bacon",
@@ -1242,6 +2165,84 @@
     "image_file": ""
   },
   {
+    "product_key": "ham",
+    "name": "DUDA Szynka farmerska wieprzowa 100 g",
+    "store": "Kaufland",
+    "old_price": 3.49,
+    "new_price": 2.49,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "3.12.2026-9.12.2026",
+    "pack": "100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "flour",
+    "name": "Mąka uniwersalna TO TA! typ 650, 1 kg",
+    "store": "Carrefour",
+    "old_price": 3.49,
+    "new_price": 2.49,
+    "promo_text": "28% taniej",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "bread",
+    "name": "Chleb drwalski 405 g sztuka",
+    "store": "Kaufland",
+    "old_price": 4.19,
+    "new_price": 2.99,
+    "promo_text": "-28%",
+    "min_quantity": 1,
+    "valid_until": "from Thursday 3.12",
+    "pack": "100 g 0.74 PLN",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "yogurt",
+    "name": "Mlekovita Jogurt typ grecki 10% tł. 400 g opakowanie",
+    "store": "Kaufland",
+    "old_price": 4.19,
+    "new_price": 2.99,
+    "promo_text": "-28%",
+    "min_quantity": 1,
+    "valid_until": "od czwartku 3.12",
+    "pack": "1 kg = 7.48",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "ham",
+    "name": "LUKULLUS Szynka pieczona 100 g",
+    "store": "Kaufland",
+    "old_price": 5.59,
+    "new_price": 3.99,
+    "promo_text": "-28%",
+    "min_quantity": 1,
+    "valid_until": "od czwartku 3.12",
+    "pack": "100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "sour_cream",
+    "name": "Mlekovita Śmietana Polska 18% tł. 400 g opakowanie",
+    "store": "Kaufland",
+    "old_price": 5.59,
+    "new_price": 3.99,
+    "promo_text": "28% taniej",
+    "min_quantity": 1,
+    "valid_until": "od czwartku 3.12",
+    "pack": "1 kg = 9.98",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "salmon",
     "name": "MOWI Łosoś atlantycki, filet ze skórą, XXL",
     "store": "Lidl",
@@ -1252,7 +2253,7 @@
     "valid_until": "07.12–13.12",
     "pack": "100 g",
     "image": "https://www.lidl.pl/assets/gcpa756bd22fbdc46938f6617597723856a.png",
-    "image_file": ""
+    "image_file": "lidl_11006115.webp"
   },
   {
     "product_key": "salmon",
@@ -1264,6 +2265,58 @@
     "min_quantity": 1,
     "valid_until": "07.12-09.12",
     "pack": "100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "mozzarella",
+    "name": "Ser Mozzarella Mlekpol plastry 150 g",
+    "store": "Netto",
+    "old_price": 6.99,
+    "new_price": 4.99,
+    "promo_text": "przy zakupie 2 szt.",
+    "min_quantity": 2,
+    "valid_until": "6.12–13.12.2026",
+    "pack": "33,27/1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "onion",
+    "name": "Polska cebula SIMPL 2 kg",
+    "store": "Carrefour",
+    "old_price": 6.99,
+    "new_price": 4.99,
+    "promo_text": "z apką Mój Carrefour, Kartą Seniora lub Kartą PAYBACK",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "opak.",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "dumplings_frozen",
+    "name": "Proste Historie Kluski śląskie z dziurką, Kopytka ziemniaczane, 450 g opakowanie",
+    "store": "Kaufland",
+    "old_price": 8.39,
+    "new_price": 5.99,
+    "promo_text": "-28%",
+    "min_quantity": 1,
+    "valid_until": "od czwartku 3.12",
+    "pack": "(=1 kg 13,31)",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "hard_cheese",
+    "name": "Ser Gouda Miletto plastry 1 kg",
+    "store": "Netto",
+    "old_price": 31.99,
+    "new_price": 22.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "6.12.2026 do 13.12.2026",
+    "pack": "1 kg",
     "image": "",
     "image_file": ""
   },
@@ -1294,6 +2347,45 @@
     "image_file": "biedronka_073f648a8d2f.webp"
   },
   {
+    "product_key": "berries",
+    "name": "Borówka 300 g, 1 opak.",
+    "store": "Netto",
+    "old_price": 24.99,
+    "new_price": 17.99,
+    "promo_text": "28% taniej",
+    "min_quantity": 1,
+    "valid_until": "6.12-12.12.2026",
+    "pack": "59.97/1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "sausage",
+    "name": "Kiełbasa śląska Mistrz Rohus 1 kg",
+    "store": "Netto",
+    "old_price": 24.99,
+    "new_price": 17.99,
+    "promo_text": "28% taniej",
+    "min_quantity": 1,
+    "valid_until": "6.12-12.12.2026",
+    "pack": "",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "salami",
+    "name": "Ser Salami w plastrach Mlekpol 800 g opakowanie",
+    "store": "Kaufland",
+    "old_price": 24.99,
+    "new_price": 17.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "3.12.2026-9.12.2026",
+    "pack": "22.49 PLN/kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "kielbasa",
     "name": "Kindziuk Kraina Wędlin Select 100 g",
     "store": "Biedronka",
@@ -1305,6 +2397,19 @@
     "pack": "szt.",
     "image": "https://zakupy.biedronka.pl/dw/image/v2/BKFJ_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwce4373b8/images/hi-res/65AB95D8474B5694379AA2AED6EF0663.jpg?sw=500&sh=500&sm=fit",
     "image_file": "biedronka_40542acde071.webp"
+  },
+  {
+    "product_key": "berries",
+    "name": "Truskawki 250 g opakowanie",
+    "store": "Kaufland",
+    "old_price": 17.99,
+    "new_price": 12.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "07.12 - 09.12",
+    "pack": "250 g opakowanie (1 kg = 51,96)",
+    "image": "",
+    "image_file": ""
   },
   {
     "product_key": "oats",
@@ -1320,6 +2425,19 @@
     "image_file": ""
   },
   {
+    "product_key": "herring",
+    "name": "Filety śledziowe à la matias* CARREFOUR 100 g",
+    "store": "Carrefour",
+    "old_price": 2.19,
+    "new_price": 1.59,
+    "promo_text": "z apką Mój Carrefour, Kartą Seniora lub Kartą PAYBACK (bez apki/Kart 1.69 zł)",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "breadcrumbs",
     "name": "Bułka tarta Pano, 750 g",
     "store": "Biedronka",
@@ -1329,6 +2447,19 @@
     "min_quantity": 2,
     "valid_until": "07.12-13.12",
     "pack": "5.32 zł/kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "kielbasa",
+    "name": "Kiełbasa krakowska z szynki OLEWNIK plastry 80 g, różne rodzaje",
+    "store": "Carrefour",
+    "old_price": 6.45,
+    "new_price": 4.69,
+    "promo_text": "cena na etykiecie zawiera obniżkę",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "opak.",
     "image": "",
     "image_file": ""
   },
@@ -1359,6 +2490,19 @@
     "image_file": ""
   },
   {
+    "product_key": "hard_cheese",
+    "name": "Ser Red Cheddar Kerrygold 200 g opakowanie",
+    "store": "Kaufland",
+    "old_price": 13.69,
+    "new_price": 9.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "3.12.2026-9.12.2026",
+    "pack": "49.95 PLN/kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "shrimp",
     "name": "Krewetki gotowane Marinero, 250 g",
     "store": "Biedronka",
@@ -1383,6 +2527,71 @@
     "pack": "33.30 zł/kg",
     "image": "https://zakupy.biedronka.pl/dw/image/v2/BKFJ_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwce4373b8/images/hi-res/65AB95D8474B5694379AA2AED6EF0663.jpg?sw=500&sh=500&sm=fit",
     "image_file": "biedronka_89e62c39bbdd.webp"
+  },
+  {
+    "product_key": "sausage",
+    "name": "MADEJ WRÓBEL Kiełbasa z cielęciną 100 g",
+    "store": "Kaufland",
+    "old_price": 2.99,
+    "new_price": 2.19,
+    "promo_text": "-26%",
+    "min_quantity": 1,
+    "valid_until": "od czwartku 3.12",
+    "pack": "100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "salmon",
+    "name": "ARCTIC FISH Łosoś wędzony pacyficzny z Patagonii w plastrach 100 g opakowanie",
+    "store": "Kaufland",
+    "old_price": 14.99,
+    "new_price": 10.99,
+    "promo_text": "-26%",
+    "min_quantity": 1,
+    "valid_until": "3.12.2026-9.12.2026",
+    "pack": "",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "bacon",
+    "name": "SOKOŁÓW Boczek surowy, wędzony 100 g",
+    "store": "Kaufland",
+    "old_price": 3.39,
+    "new_price": 2.49,
+    "promo_text": "-26%",
+    "min_quantity": 1,
+    "valid_until": "od czwartku 3.12",
+    "pack": "100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "salami",
+    "name": "Salami wieprzowe dojrzewające delikatesowe Mistrz Rohus plastry 100 g",
+    "store": "Netto",
+    "old_price": 6.79,
+    "new_price": 4.99,
+    "promo_text": "przy zakupie 2 szt., 26% taniej",
+    "min_quantity": 2,
+    "valid_until": "6.12-12.12.2026",
+    "pack": "49.90/1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "canned_tomatoes",
+    "name": "DAWTONA Passata Rustica klasyczna, z bazylią, z czosnkiem 690 g butelka",
+    "store": "Kaufland",
+    "old_price": 6.79,
+    "new_price": 4.99,
+    "promo_text": "26% taniej, najniższa cena z 30 dni przed obniżką",
+    "min_quantity": 1,
+    "valid_until": "3.12.2026-9.12.2026",
+    "pack": "100 g = 0,72",
+    "image": "",
+    "image_file": ""
   },
   {
     "product_key": "berries",
@@ -1422,6 +2631,84 @@
     "pack": "400 g",
     "image": "https://zakupy.biedronka.pl/dw/image/v2/BKFJ_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwd4268352/images/hi-res/82BA50626AFE6A0F293B2516FD124A96.jpg?sw=500&sh=500&sm=fit",
     "image_file": "biedronka_814b0a67dc1f.webp"
+  },
+  {
+    "product_key": "cottage_cheese",
+    "name": "Twaróg Delikatny President 150 g + 25 g opakowanie",
+    "store": "Kaufland",
+    "old_price": 3.49,
+    "new_price": 2.59,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "3.12.2026-9.12.2026",
+    "pack": "14.80 PLN/kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "hard_cheese",
+    "name": "Ser żółty KRÓLEWSKI SIERPC, różne rodzaje",
+    "store": "Carrefour",
+    "old_price": 4.29,
+    "new_price": 3.19,
+    "promo_text": "25% taniej",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "lettuce",
+    "name": "Sałata lodowa 1 szt.",
+    "store": "Netto",
+    "old_price": 5.35,
+    "new_price": 3.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "6.12–13.12.2026",
+    "pack": "1 szt.",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "bread",
+    "name": "Chleb razowy z maślanką 450 g",
+    "store": "Carrefour",
+    "old_price": 5.35,
+    "new_price": 3.99,
+    "promo_text": "z aplikacją Mój Carrefour, Kartą Seniora lub Kartą PAYBACK",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "8.87/kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "dumplings_frozen",
+    "name": "Pierogi z mięsem, 1 kg opakowanie",
+    "store": "Kaufland",
+    "old_price": 10.69,
+    "new_price": 7.99,
+    "promo_text": "-25%",
+    "min_quantity": 1,
+    "valid_until": "od czwartku 3.12",
+    "pack": "1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "yogurt",
+    "name": "Jogurt śmietankowy bez laktozy Maluta 220 g",
+    "store": "Netto",
+    "old_price": 3.59,
+    "new_price": 2.69,
+    "promo_text": "przy zakupie 3 szt.",
+    "min_quantity": 3,
+    "valid_until": "6.12–12.12.2026",
+    "pack": "12,23/1 kg",
+    "image": "",
+    "image_file": ""
   },
   {
     "product_key": "yogurt",
@@ -1476,6 +2763,32 @@
     "image_file": "dino_14183e75a268.webp"
   },
   {
+    "product_key": "flour",
+    "name": "Mąka Basia (różne rodzaje) 900 g",
+    "store": "Netto",
+    "old_price": 3.99,
+    "new_price": 2.99,
+    "promo_text": "przy zakupie 2 szt.",
+    "min_quantity": 2,
+    "valid_until": "",
+    "pack": "3.32/1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "yogurt",
+    "name": "Jogurt naturalny gęsty Bakoma 370 g",
+    "store": "Netto",
+    "old_price": 3.99,
+    "new_price": 2.99,
+    "promo_text": "przy zakupie 2 szt.",
+    "min_quantity": 2,
+    "valid_until": "6.12–12.12.2026",
+    "pack": "8,08/1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "bacon",
     "name": "WĘDLINIARNIA PREMIUM Boczek rolowany pieczony",
     "store": "Aldi",
@@ -1489,6 +2802,32 @@
     "image_file": "aldi_8780f061b1ed.webp"
   },
   {
+    "product_key": "bread",
+    "name": "Chleb grodzki Carrefour 400 g",
+    "store": "Carrefour",
+    "old_price": 3.99,
+    "new_price": 2.99,
+    "promo_text": "z aplikacją Mój Carrefour, Kartą Seniora lub Kartą PAYBACK",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "7.48/kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "dumplings_frozen",
+    "name": "Pierogi z serem, 500 g opakowanie",
+    "store": "Kaufland",
+    "old_price": 5.99,
+    "new_price": 4.49,
+    "promo_text": "-25%; Kaufland Card: +50 pkt",
+    "min_quantity": 1,
+    "valid_until": "od czwartku 3.12",
+    "pack": "(=1 kg 8,98)",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "salmon",
     "name": "Świeży filet z łososia atlantyckiego Marinero",
     "store": "Biedronka",
@@ -1498,6 +2837,45 @@
     "min_quantity": 1,
     "valid_until": "3.12-6.12",
     "pack": "100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "herring",
+    "name": "VICI Krojone filety śledziowe w sosie musztardowym lub chrzanowym 200 g",
+    "store": "Kaufland",
+    "old_price": 7.99,
+    "new_price": 5.99,
+    "promo_text": "-25%",
+    "min_quantity": 1,
+    "valid_until": "od 7.12",
+    "pack": "1 kg = 29,95",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "mayonnaise",
+    "name": "Winiary Majonez dekoracyjny 400 ml słoik",
+    "store": "Kaufland",
+    "old_price": 7.99,
+    "new_price": 5.99,
+    "promo_text": "najniższa cena z 30 dni przed obniżką, -25%",
+    "min_quantity": 1,
+    "valid_until": "od czwartku 3.12",
+    "pack": "100 ml 1.50",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "herring",
+    "name": "Koreczki śledziowe Corsarro (różne rodzaje) 250 g",
+    "store": "Netto",
+    "old_price": 9.99,
+    "new_price": 7.49,
+    "promo_text": "25% taniej",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "29.96/1 kg",
     "image": "",
     "image_file": ""
   },
@@ -1539,6 +2917,19 @@
     "pack": "opak. 400 g - 400 g",
     "image": "https://prd.an-pcm.com/dam/products/06_fresh-meat-fish/06-67_fresh-poultry/06-67-01_fresh-chicken/pl/78200001/0/78200001-0-3-POL%C4%98DWICZKI_Z_PIERSI_KURCZAKA%2C_400G.png",
     "image_file": "aldi_774fcd2acafb.webp"
+  },
+  {
+    "product_key": "mayonnaise",
+    "name": "Ocetix Majonez pomorski stołowy 620 g słoik",
+    "store": "Kaufland",
+    "old_price": 11.99,
+    "new_price": 8.99,
+    "promo_text": "najniższa cena z 30 dni przed obniżką, -25%",
+    "min_quantity": 1,
+    "valid_until": "od czwartku 3.12",
+    "pack": "100 g 1.45",
+    "image": "",
+    "image_file": ""
   },
   {
     "product_key": "avocado",
@@ -1591,6 +2982,45 @@
     "image_file": ""
   },
   {
+    "product_key": "herring",
+    "name": "Krajanka śledziowa Corsarro (różne rodzaje) 600 g",
+    "store": "Netto",
+    "old_price": 19.99,
+    "new_price": 14.99,
+    "promo_text": "25% taniej",
+    "min_quantity": 1,
+    "valid_until": "6.12–12.12.2026",
+    "pack": "24.98/1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "herring",
+    "name": "Zawijające śledziowe Corsarro po chłopsku / po kaszubsku 500 g",
+    "store": "Netto",
+    "old_price": 19.99,
+    "new_price": 14.99,
+    "promo_text": "25% taniej",
+    "min_quantity": 1,
+    "valid_until": "6.12–12.12.2026",
+    "pack": "29.98/1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "ham",
+    "name": "Szynka Basiuni SOKOŁÓW wieprzowa, drobiowa 140 g",
+    "store": "Carrefour",
+    "old_price": 7.85,
+    "new_price": 5.89,
+    "promo_text": "24% taniej",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "opak.",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "bulgur",
     "name": "Kasza bulgur Plony Natury 4x100 g",
     "store": "Biedronka",
@@ -1604,6 +3034,45 @@
     "image_file": "biedronka_dd75073cba61.webp"
   },
   {
+    "product_key": "kielbasa",
+    "name": "BALCERZAK Kiełbasa Kindziuk 100 g",
+    "store": "Kaufland",
+    "old_price": 5.29,
+    "new_price": 3.99,
+    "promo_text": "-24%",
+    "min_quantity": 1,
+    "valid_until": "od czwartku 3.12",
+    "pack": "100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "kielbasa",
+    "name": "Kiełbasa podwawelska Z NASZEJ WĘDZARNI",
+    "store": "Carrefour",
+    "old_price": 3.69,
+    "new_price": 2.79,
+    "promo_text": "z apką Mój Carrefour, Kartą Seniora lub Kartą PAYBACK",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "sausage",
+    "name": "SOKOŁÓW Kiełbaski śląskie bez osłonki 100 g",
+    "store": "Kaufland",
+    "old_price": 3.29,
+    "new_price": 2.49,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "3.12.2026-9.12.2026",
+    "pack": "100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "white_fish",
     "name": "Mintaj, filet bez skóry, XXL",
     "store": "Lidl",
@@ -1614,7 +3083,7 @@
     "valid_until": "07.12–13.12",
     "pack": "100 g",
     "image": "https://www.lidl.pl/assets/gcp8ee1d6ae51404473ab0c905dff7449b1.png",
-    "image_file": ""
+    "image_file": "lidl_11438174.webp"
   },
   {
     "product_key": "white_fish",
@@ -1682,6 +3151,32 @@
     "image_file": "biedronka_f7ddb4520767.webp"
   },
   {
+    "product_key": "milk",
+    "name": "Mleko zagęszczone słodzone Gostyńskie, 530 g",
+    "store": "Netto",
+    "old_price": 10.49,
+    "new_price": 7.99,
+    "promo_text": "przy zakupie 2 szt.",
+    "min_quantity": 2,
+    "valid_until": "3.12-23.12.2026",
+    "pack": "15,08/1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "salmon",
+    "name": "Łosoś świeży Carrefour porcje z fileta opakowanie MAP",
+    "store": "Carrefour",
+    "old_price": 5.89,
+    "new_price": 4.49,
+    "promo_text": "z apką Mój Carrefour, Kartą Seniora lub Kartą PAYBACK",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "cream_cheese",
     "name": "Serek kanapkowy Hochland 3 rodzaje, 130 g",
     "store": "Dino",
@@ -1695,6 +3190,19 @@
     "image_file": "dino_3bfe0da90ccd.webp"
   },
   {
+    "product_key": "corn_canned",
+    "name": "DAWTONA Kukurydza Gold 285/340 g puszka",
+    "store": "Kaufland",
+    "old_price": 5.19,
+    "new_price": 3.99,
+    "promo_text": "-23%, najniższa cena z 30 dni przed obniżką",
+    "min_quantity": 1,
+    "valid_until": "3.12.2026-9.12.2026",
+    "pack": "100 g = 1,40",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "dumplings_frozen",
     "name": "Knedle ze śliwkami Kuchnia Smaku 600g",
     "store": "Dino",
@@ -1706,6 +3214,32 @@
     "pack": "",
     "image": "https://api.marketdino.pl/media/filer_public/bc/c7/bcc78ec5-3d7f-4633-86e0-46bfbf5b3da7/5901912628311.webp?v=1",
     "image_file": "dino_ddc55ef4f2dd.webp"
+  },
+  {
+    "product_key": "white_fish",
+    "name": "Karp bio CARREFOUR płat ze skórą opakowanie MAP",
+    "store": "Carrefour",
+    "old_price": 6.49,
+    "new_price": 4.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "hard_cheese",
+    "name": "Ser Rycki Ryki Edam / Maasdam kostka 300 g",
+    "store": "Netto",
+    "old_price": 12.99,
+    "new_price": 9.99,
+    "promo_text": "przy zakupie 2 szt.",
+    "min_quantity": 2,
+    "valid_until": "6.12–13.12.2026",
+    "pack": "33,30/1 kg",
+    "image": "",
+    "image_file": ""
   },
   {
     "product_key": "salami",
@@ -1734,6 +3268,19 @@
     "image_file": ""
   },
   {
+    "product_key": "bacon",
+    "name": "Boczek wędzony surowy Stół Sołtysa 1 kg",
+    "store": "Netto",
+    "old_price": 30.99,
+    "new_price": 23.9,
+    "promo_text": "22% taniej",
+    "min_quantity": 1,
+    "valid_until": "6.12-12.12.2026",
+    "pack": "",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "pork_neck",
     "name": "Karkówka wieprzowa bez kości, kotlety Kraina Mięs, 560 g",
     "store": "Biedronka",
@@ -1743,6 +3290,84 @@
     "min_quantity": 1,
     "valid_until": "7.12-9.12",
     "pack": "szt.",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "yogurt",
+    "name": "Jogurt 7 Zbóż Bakoma 300 g, różne rodzaje",
+    "store": "Carrefour",
+    "old_price": 5.15,
+    "new_price": 3.99,
+    "promo_text": "22% taniej",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "13,30/kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "cottage_cheese",
+    "name": "Twaróg ŁOWICZ klinek 250 g",
+    "store": "Carrefour",
+    "old_price": 5.15,
+    "new_price": 3.99,
+    "promo_text": "22% taniej, różne rodzaje",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "15.96/kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "herring",
+    "name": "Koreczki śledziowe MORS 230 g",
+    "store": "Carrefour",
+    "old_price": 10.29,
+    "new_price": 7.99,
+    "promo_text": "z apką Mój Carrefour, Kartą Seniora lub Kartą PAYBACK",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "3.47/100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "bread",
+    "name": "Bułka swojska Carrefour 98 g",
+    "store": "Carrefour",
+    "old_price": 1.79,
+    "new_price": 1.39,
+    "promo_text": "przy zakupie 3 szt.",
+    "min_quantity": 3,
+    "valid_until": "",
+    "pack": "1.42/100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "turkey",
+    "name": "INDYKPOL BIANKA Pierś gotowana z indyka 100 g",
+    "store": "Kaufland",
+    "old_price": 3.59,
+    "new_price": 2.79,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "3.12.2026-9.12.2026",
+    "pack": "100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "dumplings_frozen",
+    "name": "Pasztaciki z kapustą i grzybami CARREFOUR 250 g",
+    "store": "Carrefour",
+    "old_price": 8.35,
+    "new_price": 6.49,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "opak.",
     "image": "",
     "image_file": ""
   },
@@ -1760,6 +3385,32 @@
     "image_file": ""
   },
   {
+    "product_key": "mozzarella",
+    "name": "Ser Mozzarella & Cheddar wiórki Mlekovita 200 g opakowanie",
+    "store": "Kaufland",
+    "old_price": 8.99,
+    "new_price": 6.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "3.12.2026-9.12.2026",
+    "pack": "34.95 PLN/kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "mayonnaise",
+    "name": "Schedro Majonez 67% tł. 300 g opakowanie",
+    "store": "Kaufland",
+    "old_price": 8.99,
+    "new_price": 6.99,
+    "promo_text": "najniższa cena z 30 dni przed obniżką, -22%",
+    "min_quantity": 1,
+    "valid_until": "od czwartku 3.12",
+    "pack": "100 g 2.33",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "frankfurters",
     "name": "Parówki z szynki Krakus 240 g",
     "store": "Dino",
@@ -1771,6 +3422,19 @@
     "pack": "240 g",
     "image": "https://api.marketdino.pl/media/filer_public_thumbnails/filer_public/3d/57/3d5793d2-55fd-4eb5-8c4e-7930e6220ae4/tlo-kafelka-01.png__800x1300_ALIAS-desktop_group_banner_format-WEBP_subsampling-2.webp?v=1",
     "image_file": "dino_959b0dcbf2b3.webp"
+  },
+  {
+    "product_key": "salami",
+    "name": "Kiełbasa krakowska sucha ekstra KRAKUS",
+    "store": "Carrefour",
+    "old_price": 7.69,
+    "new_price": 5.99,
+    "promo_text": "22% taniej",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "100 g",
+    "image": "",
+    "image_file": ""
   },
   {
     "product_key": "cabbage",
@@ -1811,6 +3475,84 @@
     "image_file": ""
   },
   {
+    "product_key": "milk",
+    "name": "SM Gostyń Mleko zagęszczone niesłodzone 7,5% tł. 500 g opakowanie",
+    "store": "Kaufland",
+    "old_price": 5.75,
+    "new_price": 4.49,
+    "promo_text": "-21%, najniższa cena z 30 dni przed obniżką",
+    "min_quantity": 1,
+    "valid_until": "od czwartku 3.12",
+    "pack": "1 kg = 8.98",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "herring",
+    "name": "Płaty śledziowe marynowane w zalewie octowej z cebulą Bismarck Corsarro 400 g/220 g",
+    "store": "Netto",
+    "old_price": 11.49,
+    "new_price": 8.99,
+    "promo_text": "21% TANIEJ",
+    "min_quantity": 1,
+    "valid_until": "od 6.12 do 12.12.2026",
+    "pack": "40.86/1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "mayonnaise",
+    "name": "Winiary Majonez lekki, sałatkowy 300 ml słoik",
+    "store": "Kaufland",
+    "old_price": 6.99,
+    "new_price": 5.49,
+    "promo_text": "najniższa cena z 30 dni przed obniżką, -21%",
+    "min_quantity": 1,
+    "valid_until": "od czwartku 3.12",
+    "pack": "100 ml 1.83",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "turkey",
+    "name": "Mięso mielone z fileta indyka, opakowanie MAP, 400 g",
+    "store": "Carrefour",
+    "old_price": 13.99,
+    "new_price": 10.99,
+    "promo_text": "z apką Mój Carrefour, Kartą Seniora lub Kartą PAYBACK; bez apki 34.98 zł/kg",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "27.48 zł/kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "honey",
+    "name": "Krem miodowy HUZAR 250 g, różne rodzaje",
+    "store": "Carrefour",
+    "old_price": 13.99,
+    "new_price": 10.99,
+    "promo_text": "21% TANIEJ",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "43,96/kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "breadcrumbs",
+    "name": "Kuchelia Bułka tarta chrupiąca 250 g",
+    "store": "Kaufland",
+    "old_price": 3.79,
+    "new_price": 2.99,
+    "promo_text": "-21%, najniższa cena z 30 dni przed obniżką",
+    "min_quantity": 1,
+    "valid_until": "3.12.2026-9.12.2026",
+    "pack": "=1 kg 11.96",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "cottage_cheese",
     "name": "DELUXE Twaróg sernikowy 24%",
     "store": "Lidl",
@@ -1821,7 +3563,7 @@
     "valid_until": "07.12–09.12",
     "pack": "1 kg",
     "image": "https://www.lidl.pl/assets/gcpcad34bba193a44e8b8d378ba6f321957.png",
-    "image_file": ""
+    "image_file": "lidl_11408476.webp"
   },
   {
     "product_key": "hard_cheese",
@@ -1863,6 +3605,19 @@
     "image_file": ""
   },
   {
+    "product_key": "eggs",
+    "name": "Jaja z chowu ściółkowego klasa wagowa M 10 szt. opakowanie",
+    "store": "Kaufland",
+    "old_price": 9.99,
+    "new_price": 7.89,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "3.12–9.12",
+    "pack": "0.79 PLN/szt",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "cottage_cheese",
     "name": "Serek homogenizowany Piątnica, 150 g",
     "store": "Biedronka",
@@ -1872,6 +3627,19 @@
     "min_quantity": 3,
     "valid_until": "7.12-13.12",
     "pack": "16.60 zł/kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "cream",
+    "name": "Zott PRIMO Śmietanka 30% tł. 200 g opakowanie",
+    "store": "Kaufland",
+    "old_price": 4.79,
+    "new_price": 3.79,
+    "promo_text": "-20%",
+    "min_quantity": 1,
+    "valid_until": "od czwartku 3.12",
+    "pack": "(=1 kg 18,95)",
     "image": "",
     "image_file": ""
   },
@@ -1889,6 +3657,32 @@
     "image_file": "dino_9df4d515a554.webp"
   },
   {
+    "product_key": "hard_cheese",
+    "name": "Ser sałatkowo-kanapkowy Favita Mlekovita 270 g opakowanie",
+    "store": "Kaufland",
+    "old_price": 5.65,
+    "new_price": 4.49,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "3.12.2026-9.12.2026",
+    "pack": "16.63 PLN/kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "white_fish",
+    "name": "Polędwica z mintaja CARREFOUR opakowanie skin",
+    "store": "Carrefour",
+    "old_price": 5.64,
+    "new_price": 4.49,
+    "promo_text": "z apką Mój Carrefour/Kartą Seniora/Kartą PAYBACK",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "beetroot",
     "name": "Ryneczek Lidla Buraki czerwone, luzem",
     "store": "Lidl",
@@ -1899,6 +3693,45 @@
     "valid_until": "07.12–09.12",
     "pack": "1 kg",
     "image": "https://www.lidl.pl/assets/gcpa3793dd05a264fb7aefc080737c99106.png",
+    "image_file": "lidl_11029663.webp"
+  },
+  {
+    "product_key": "beetroot",
+    "name": "Polskie buraki czerwone luzem",
+    "store": "Kaufland",
+    "old_price": 2.49,
+    "new_price": 1.99,
+    "promo_text": "Produkt polski",
+    "min_quantity": 1,
+    "valid_until": "07.12 - 09.12",
+    "pack": "1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "beetroot",
+    "name": "Polskie buraki czerwone luzem 1 kg",
+    "store": "Kaufland",
+    "old_price": 2.49,
+    "new_price": 1.99,
+    "promo_text": "Produkt polski, -20%",
+    "min_quantity": 1,
+    "valid_until": "7.12-9.12",
+    "pack": "1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "cream",
+    "name": "Piątnica Śmietanka gęsta do deserów 36% tł. 200 g opakowanie",
+    "store": "Kaufland",
+    "old_price": 4.49,
+    "new_price": 3.59,
+    "promo_text": "-20%",
+    "min_quantity": 1,
+    "valid_until": "od czwartku 3.12",
+    "pack": "1 kg = 17.95",
+    "image": "",
     "image_file": ""
   },
   {
@@ -1941,6 +3774,32 @@
     "image_file": "dino_67af88e6d6f9.webp"
   },
   {
+    "product_key": "cabbage",
+    "name": "Polska kapusta pekińska CARREFOUR",
+    "store": "Carrefour",
+    "old_price": 4.99,
+    "new_price": 3.99,
+    "promo_text": "z apką Mój Carrefour, Kartą Seniora lub Kartą PAYBACK",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "beetroot",
+    "name": "Ćwikła tradycyjna 350 g",
+    "store": "Carrefour",
+    "old_price": 4.99,
+    "new_price": 3.99,
+    "promo_text": "z apką Mój Carrefour, Kartą Seniora lub Kartą PAYBACK",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "szt.",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "cottage_cheese",
     "name": "Kozi serek twarogowy Delikate, 125 g",
     "store": "Biedronka",
@@ -1952,6 +3811,32 @@
     "pack": "39.92 zł/kg",
     "image": "https://zakupy.biedronka.pl/dw/image/v2/BKFJ_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw7524b144/images/hi-res/3845198EF58DCC92A2DE20E6F95E1479.jpg?sw=500&sh=500&sm=fit",
     "image_file": "biedronka_607201019b70.webp"
+  },
+  {
+    "product_key": "salami",
+    "name": "Kiełbasa myśliwska sucha KRAKUS",
+    "store": "Carrefour",
+    "old_price": 6.49,
+    "new_price": 5.19,
+    "promo_text": "20% taniej",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "dumplings_frozen",
+    "name": "Pierogi z kapustą i grzybami CARREFOUR 400 g",
+    "store": "Carrefour",
+    "old_price": 7.49,
+    "new_price": 5.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "opak.",
+    "image": "",
+    "image_file": ""
   },
   {
     "product_key": "cucumber",
@@ -2032,6 +3917,71 @@
     "image_file": "dino_3ee311b5e490.webp"
   },
   {
+    "product_key": "zucchini",
+    "name": "Cukinia luz 1 kg",
+    "store": "Netto",
+    "old_price": 9.99,
+    "new_price": 7.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "6.12–13.12.2026",
+    "pack": "1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "herring",
+    "name": "Filety śledziowe LISNER 280 g",
+    "store": "Carrefour",
+    "old_price": 10.89,
+    "new_price": 8.71,
+    "promo_text": "przy zakupie 2 opak. (40% drugi taniej)",
+    "min_quantity": 2,
+    "valid_until": "",
+    "pack": "31.11/kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "white_fish",
+    "name": "Paluszki rybne z mintaja, 405 g opakowanie",
+    "store": "Kaufland",
+    "old_price": 14.99,
+    "new_price": 11.99,
+    "promo_text": "20% taniej",
+    "min_quantity": 1,
+    "valid_until": "od czwartku 3.12",
+    "pack": "(=1 kg 29,60)",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "pork_neck",
+    "name": "Karkówka wieprzowa Sztuka Mięsa plastry 560 g",
+    "store": "Netto",
+    "old_price": 17.49,
+    "new_price": 13.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "6.12-13.12.2026",
+    "pack": "24.98/1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "eggs",
+    "name": "Jaja jak ze wsi JAJ-POL rozm. XL, 10 szt.",
+    "store": "Carrefour",
+    "old_price": 17.49,
+    "new_price": 13.99,
+    "promo_text": "20% taniej",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "1.40/szt.",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "white_fish",
     "name": "Filety z mintaja bez skóry Fiske, 475 g",
     "store": "Biedronka",
@@ -2041,6 +3991,19 @@
     "min_quantity": 2,
     "valid_until": "07.12-13.12",
     "pack": "33.66 zł/kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "orange",
+    "name": "Pomarańcze* SANLUCAR 1,5 kg",
+    "store": "Carrefour",
+    "old_price": 19.99,
+    "new_price": 15.99,
+    "promo_text": "z apką/Kartami Mój Carrefour, Kartą Seniora lub Kartą PAYBACK",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "10,66/kg",
     "image": "",
     "image_file": ""
   },
@@ -2082,6 +4045,84 @@
     "valid_until": ""
   },
   {
+    "product_key": "cottage_cheese",
+    "name": "Twaróg półtłusty WŁOSZCZOWA krajanka 1 kg",
+    "store": "Carrefour",
+    "old_price": 18.69,
+    "new_price": 14.99,
+    "promo_text": "19% taniej",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "whole_chicken",
+    "name": "Kurczak Zagrodowy z Podlasia tuszka 1 kg",
+    "store": "Netto",
+    "old_price": 22.99,
+    "new_price": 18.49,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "6.12-13.12.2026",
+    "pack": "1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "cabbage",
+    "name": "Kapusta biała luz 1 kg",
+    "store": "Netto",
+    "old_price": 3.09,
+    "new_price": 2.49,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "6.12–13.12.2026",
+    "pack": "1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "mozzarella",
+    "name": "Ser mozzarella różne rodzaje",
+    "store": "Carrefour",
+    "old_price": 3.08,
+    "new_price": 2.49,
+    "promo_text": "19% taniej",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "peas_frozen",
+    "name": "DAWTONA Groszek zielony 240/400 g puszka",
+    "store": "Kaufland",
+    "old_price": 3.69,
+    "new_price": 2.99,
+    "promo_text": "-18%, najniższa cena z 30 dni przed obniżką",
+    "min_quantity": 1,
+    "valid_until": "3.12.2026-9.12.2026",
+    "pack": "100 g = 1,25",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "pork_chop",
+    "name": "Polędwiczki wieprzowe",
+    "store": "Carrefour",
+    "old_price": 33.29,
+    "new_price": 26.99,
+    "promo_text": "z apką Mój Carrefour, Kartą Seniora lub Kartą PAYBACK",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "berries",
     "name": "Malina 200g szt",
     "store": "Dino",
@@ -2095,6 +4136,32 @@
     "image_file": "dino_0439672f24e5.webp"
   },
   {
+    "product_key": "white_fish",
+    "name": "Abramczyk Dorsz czarny, kostka z filetów, 570 g opakowanie",
+    "store": "Kaufland",
+    "old_price": 26.99,
+    "new_price": 21.99,
+    "promo_text": "-18%",
+    "min_quantity": 1,
+    "valid_until": "od czwartku 3.12",
+    "pack": "(=1 kg 38,58)",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "mozzarella",
+    "name": "Ser Mozzarella Galbani 125 g",
+    "store": "Netto",
+    "old_price": 5.49,
+    "new_price": 4.49,
+    "promo_text": "przy zakupie 2 szt.",
+    "min_quantity": 2,
+    "valid_until": "6.12.2026 do 13.12.2026",
+    "pack": "1 szt.",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "chicken_thigh",
     "name": "Mięso z uda kurczaka, 500 g",
     "store": "Biedronka",
@@ -2104,6 +4171,32 @@
     "min_quantity": 1,
     "valid_until": "7.12-9.12",
     "pack": "szt.",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "herring",
+    "name": "Śledzie od Serca Contimax (różne rodzaje) 300 g/220 g",
+    "store": "Netto",
+    "old_price": 10.99,
+    "new_price": 8.99,
+    "promo_text": "18% TANIEJ",
+    "min_quantity": 1,
+    "valid_until": "od 6.12 do 12.12.2026",
+    "pack": "40.86/1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "hard_cheese",
+    "name": "Ser Gouda Mlekovita wiórki 300 g",
+    "store": "Netto",
+    "old_price": 10.99,
+    "new_price": 8.99,
+    "promo_text": "przy zakupie 2 szt.",
+    "min_quantity": 2,
+    "valid_until": "6.12.2026 do 13.12.2026",
+    "pack": "1 szt.",
     "image": "",
     "image_file": ""
   },
@@ -2173,6 +4266,19 @@
     "image_file": ""
   },
   {
+    "product_key": "ground_beef",
+    "name": "Mięso mielone wołowe ekstra CARREFOUR, 300 g",
+    "store": "Carrefour",
+    "old_price": 16.99,
+    "new_price": 13.99,
+    "promo_text": "z apką Mój Carrefour, Kartą Seniora lub Kartą PAYBACK; bez apki 56.63 zł/kg",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "46.63 zł/kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "hard_cheese",
     "name": "Ser z dziurami Rycerski w plastrach Świątowid, 135 g",
     "store": "Biedronka",
@@ -2182,6 +4288,45 @@
     "min_quantity": 1,
     "valid_until": "03.12-06.12",
     "pack": "135 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "ham",
+    "name": "Pieczeń wiedeńska JBB",
+    "store": "Carrefour",
+    "old_price": 2.29,
+    "new_price": 1.89,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "sour_cream",
+    "name": "Śmietana 18% Piątnica 200 g",
+    "store": "Netto",
+    "old_price": 2.89,
+    "new_price": 2.39,
+    "promo_text": "przy zakupie 2 szt.",
+    "min_quantity": 2,
+    "valid_until": "6.12–12.12.2026",
+    "pack": "11,95/1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "ham",
+    "name": "Szynka konserwowa KRAKUS w puszce 455 g",
+    "store": "Carrefour",
+    "old_price": 16.89,
+    "new_price": 13.99,
+    "promo_text": "17% taniej",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "szt.",
     "image": "",
     "image_file": ""
   },
@@ -2236,6 +4381,19 @@
     "image_file": ""
   },
   {
+    "product_key": "cottage_cheese",
+    "name": "Serek wiejski PIĄTNICA 200 g",
+    "store": "Carrefour",
+    "old_price": 2.99,
+    "new_price": 2.49,
+    "promo_text": "16% taniej",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "1.25/100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "beetroot",
     "name": "All Seasons Buraczki wiórki",
     "store": "Aldi",
@@ -2262,6 +4420,45 @@
     "image_file": "biedronka_8d43d7c3b3df.webp"
   },
   {
+    "product_key": "broccoli",
+    "name": "Brokuł 500 g sztuka",
+    "store": "Kaufland",
+    "old_price": 5.99,
+    "new_price": 4.99,
+    "promo_text": "Xtra kupon w aplikacji, można użyć wielokrotnie",
+    "min_quantity": 1,
+    "valid_until": "3.12.2026 do 9.12.2026",
+    "pack": "",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "herring",
+    "name": "Śledzik Na Raz w oleju z cebulką XXL Lisner 150 g",
+    "store": "Netto",
+    "old_price": 6.59,
+    "new_price": 5.49,
+    "promo_text": "16% taniej",
+    "min_quantity": 1,
+    "valid_until": "6.12–13.12.2026",
+    "pack": "36.60/1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "feta",
+    "name": "Ser sałatkowy Kortos 160 g, różne rodzaje",
+    "store": "Carrefour",
+    "old_price": 7.19,
+    "new_price": 5.99,
+    "promo_text": "16% taniej",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "3,74/100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "berries",
     "name": "Żurawina, opak. 250 g",
     "store": "Biedronka",
@@ -2271,6 +4468,58 @@
     "min_quantity": 1,
     "valid_until": "07.12-09.12",
     "pack": "250 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "herring",
+    "name": "Śledź atlantycki w sosie Lisner (różne rodzaje) 280 g / 350 g",
+    "store": "Netto",
+    "old_price": 11.99,
+    "new_price": 9.99,
+    "promo_text": "cena za 1 szt. przy zakupie 2 szt.; 16% taniej",
+    "min_quantity": 2,
+    "valid_until": "6.12-12.12.2026",
+    "pack": "35.68/1 kg (280 g); 28.54/1 kg (350 g)",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "bell_pepper",
+    "name": "Papryka czerwona luzem 1 kg",
+    "store": "Kaufland",
+    "old_price": 17.99,
+    "new_price": 14.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "7.12-9.12",
+    "pack": "",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "frankfurters",
+    "name": "Frankfurterki PEKPOL",
+    "store": "Carrefour",
+    "old_price": 4.0,
+    "new_price": 3.35,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "bread",
+    "name": "Chleb tostowy Dan Cake 500 g pszenny, pełnoziarnisty",
+    "store": "Carrefour",
+    "old_price": 5.95,
+    "new_price": 4.99,
+    "promo_text": "najniższa cena z 30 dni przed obniżką",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "opak.",
     "image": "",
     "image_file": ""
   },
@@ -2379,6 +4628,19 @@
     "image_file": ""
   },
   {
+    "product_key": "white_fish",
+    "name": "Karp tusza",
+    "store": "Carrefour",
+    "old_price": 4.39,
+    "new_price": 3.69,
+    "promo_text": "z apką/Kartami",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "pasta",
     "name": "za szt. Makaron tortellini z boczkiem wędzonym Bonta 250g",
     "store": "Dino",
@@ -2392,6 +4654,32 @@
     "image_file": "dino_2fa10c0c269d.webp"
   },
   {
+    "product_key": "feta",
+    "name": "Ser Favita 270 g, różne rodzaje",
+    "store": "Carrefour",
+    "old_price": 5.69,
+    "new_price": 4.79,
+    "promo_text": "15% taniej",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "17,74/kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "salmon",
+    "name": "Łosoś wędzony JAKOŚĆ Z NATURY CARREFOUR plastry, 250 g",
+    "store": "Carrefour",
+    "old_price": 31.99,
+    "new_price": 26.99,
+    "promo_text": "z apką Mój Carrefour/Kartą Seniora/Kartą PAYBACK",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "opak.",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "pork_chop",
     "name": "Schab wieprzowy z kością, schłodzony",
     "store": "Dino",
@@ -2403,6 +4691,32 @@
     "pack": "",
     "image": "https://api.marketdino.pl/media/filer_public/86/5b/865b0e69-4c6d-4d15-9a7f-270785731a8a/schab_z_koscia_72993_1_copy.webp?v=1",
     "image_file": "dino_4bda8f974730.webp"
+  },
+  {
+    "product_key": "ham",
+    "name": "Szynka wieprzowa eksportowa Krakus plastry 120 g",
+    "store": "Netto",
+    "old_price": 5.89,
+    "new_price": 4.99,
+    "promo_text": "przy zakupie 2 szt., 16% taniej",
+    "min_quantity": 2,
+    "valid_until": "7.12-12.12.2026",
+    "pack": "41.58/1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "garlic",
+    "name": "Polski czosnek JAKOŚĆ Z NATURY CARREFOUR",
+    "store": "Carrefour",
+    "old_price": 1.99,
+    "new_price": 1.69,
+    "promo_text": "z apką Mój Carrefour, Kartą Seniora lub Kartą PAYBACK",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "szt.",
+    "image": "",
+    "image_file": ""
   },
   {
     "product_key": "corn_canned",
@@ -2431,6 +4745,19 @@
     "image_file": "aldi_4c5f6b3dbdad.webp"
   },
   {
+    "product_key": "herring",
+    "name": "Filety śledziowe z kurkami Lisner 600 g/357 g",
+    "store": "Netto",
+    "old_price": 19.99,
+    "new_price": 16.99,
+    "promo_text": "15% taniej",
+    "min_quantity": 1,
+    "valid_until": "6.12-12.12.2026",
+    "pack": "47.59/1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "berries",
     "name": "Borówki amerykańskie",
     "store": "Aldi",
@@ -2442,6 +4769,71 @@
     "pack": "opak. 300 g",
     "image": "https://prd.an-pcm.com/dam/products/08_fruits-vegetables/08-58_fruits/08-58-04_berries/pl/82740002/0/62080000-0-3-BOR%C3%93WKA_AMERYKA%C5%83SKA_125G.png",
     "image_file": "aldi_c301599bc32b.webp"
+  },
+  {
+    "product_key": "orange",
+    "name": "Mandarynki* SANLUCAR 1,5 kg",
+    "store": "Carrefour",
+    "old_price": 19.99,
+    "new_price": 16.99,
+    "promo_text": "z apką/Kartami Mój Carrefour, Kartą Seniora lub Kartą PAYBACK",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "11,33/kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "white_fish",
+    "name": "Karp dzwonka",
+    "store": "Carrefour",
+    "old_price": 4.69,
+    "new_price": 3.99,
+    "promo_text": "z apką/Kartami",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "cream",
+    "name": "Śmietanka PIĄTNICA gęsta 36%, 200 g",
+    "store": "Carrefour",
+    "old_price": 4.69,
+    "new_price": 3.99,
+    "promo_text": "14% taniej",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "2.00/100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "feta",
+    "name": "Ser sałatkowo-kanapkowy Favita Mlekovita (różne rodzaje) 270 g",
+    "store": "Netto",
+    "old_price": 6.45,
+    "new_price": 5.49,
+    "promo_text": "przy zakupie 2 szt.",
+    "min_quantity": 2,
+    "valid_until": "6.12.2026 do 13.12.2026",
+    "pack": "1 szt.",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "milk",
+    "name": "Mleko odtłuszczone w proszku Mlekovita, 250 g",
+    "store": "Netto",
+    "old_price": 11.69,
+    "new_price": 9.99,
+    "promo_text": "przy zakupie 2 szt. (14% taniej)",
+    "min_quantity": 2,
+    "valid_until": "3.12-23.12.2026",
+    "pack": "39,96/1 kg",
+    "image": "",
+    "image_file": ""
   },
   {
     "product_key": "rice",
@@ -2457,6 +4849,32 @@
     "image_file": "dino_0e845f8edaaa.webp"
   },
   {
+    "product_key": "white_fish",
+    "name": "Karp patroszony",
+    "store": "Carrefour",
+    "old_price": 3.49,
+    "new_price": 2.99,
+    "promo_text": "z apką/Kartami",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "yogurt",
+    "name": "Jogurt Skyr Łaciaty 150 g, różne rodzaje",
+    "store": "Carrefour",
+    "old_price": 3.49,
+    "new_price": 2.99,
+    "promo_text": "14% taniej",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "1,99/100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "bell_pepper",
     "name": "All Seasons Papryka konserwowa",
     "store": "Aldi",
@@ -2468,6 +4886,32 @@
     "pack": "słoik 650 g",
     "image": "https://prd.an-pcm.com/dam/products/09_pantry/09-47_canned-food/09-47-03_pickled-vegetables/pl/30870003/0/30870003-0-1-ALL.SEAS_PAPRYKA_KONSERWOWA_650_G.png",
     "image_file": "aldi_c5f44a6eab70.webp"
+  },
+  {
+    "product_key": "white_fish",
+    "name": "Polędwica z dorsza czarnego* CARREFOUR 100 g",
+    "store": "Carrefour",
+    "old_price": 6.99,
+    "new_price": 5.99,
+    "promo_text": "z apką Mój Carrefour, Kartą Seniora lub Kartą PAYBACK (bez apki/Kart 6.49 zł)",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "berries",
+    "name": "Jeżyny 125 g opakowanie",
+    "store": "Kaufland",
+    "old_price": 13.99,
+    "new_price": 11.99,
+    "promo_text": "Xtra kupon w aplikacji, można użyć wielokrotnie",
+    "min_quantity": 1,
+    "valid_until": "3.12.2026 do 9.12.2026",
+    "pack": "",
+    "image": "",
+    "image_file": ""
   },
   {
     "product_key": "chicken_breast",
@@ -2496,6 +4940,19 @@
     "image_file": "dino_a06fc5ce6119.webp"
   },
   {
+    "product_key": "herring",
+    "name": "Śledzie od Serca Contimax (różne rodzaje) 900 g/600 g",
+    "store": "Netto",
+    "old_price": 20.99,
+    "new_price": 17.99,
+    "promo_text": "14% TANIEJ",
+    "min_quantity": 1,
+    "valid_until": "od 6.12 do 12.12.2026",
+    "pack": "29.98/1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "salami",
     "name": "Salami Rogal",
     "store": "Dino",
@@ -2507,6 +4964,19 @@
     "pack": "",
     "image": "https://api.marketdino.pl/media/filer_public/51/00/5100a568-49ca-466e-b497-d2abf71192cf/bankietowe_salami_rogal_74275_copy.webp?v=1",
     "image_file": "dino_a3127fe60d83.webp"
+  },
+  {
+    "product_key": "dumplings_frozen",
+    "name": "Krokiety CARREFOUR 400 g z mięsem, z kapustą i grzybami",
+    "store": "Carrefour",
+    "old_price": 7.55,
+    "new_price": 6.49,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "opak.",
+    "image": "",
+    "image_file": ""
   },
   {
     "product_key": "potatoes",
@@ -2535,6 +5005,45 @@
     "image_file": "biedronka_cf41352115ce.webp"
   },
   {
+    "product_key": "beef_steak",
+    "name": "Udziec wołowy bez kości, dolna zrazowa, skrzydło",
+    "store": "Carrefour",
+    "old_price": 57.99,
+    "new_price": 49.99,
+    "promo_text": "z apką Mój Carrefour, Kartą Seniora lub Kartą PAYBACK",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "chicken_drumsticks",
+    "name": "Podudzie z kurczaka Sztuka Mięsa 1 kg",
+    "store": "Netto",
+    "old_price": 13.89,
+    "new_price": 11.99,
+    "promo_text": "Produkt polski",
+    "min_quantity": 1,
+    "valid_until": "6.12-13.12.2026",
+    "pack": "1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "parmesan",
+    "name": "Ser Grana Padano PDO Zanetti 200 g",
+    "store": "Netto",
+    "old_price": 17.35,
+    "new_price": 14.99,
+    "promo_text": "przy zakupie 2 szt.",
+    "min_quantity": 2,
+    "valid_until": "6.12–13.12.2026",
+    "pack": "74,95/1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "bread",
     "name": "Półbagietka pełnoziarnista, 100 g",
     "store": "Biedronka",
@@ -2559,6 +5068,32 @@
     "pack": "10.79 zł/kg",
     "image": "https://zakupy.biedronka.pl/dw/image/v2/BKFJ_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw06864035/images/hi-res/272223.jpg?sw=500&sh=500&sm=fit",
     "image_file": "biedronka_b135a6236539.webp"
+  },
+  {
+    "product_key": "yogurt",
+    "name": "Jogurt Cavalier Olma (różne rodzaje) 140 g",
+    "store": "Netto",
+    "old_price": 2.99,
+    "new_price": 2.59,
+    "promo_text": "przy zakupie 2 szt.",
+    "min_quantity": 2,
+    "valid_until": "",
+    "pack": "18,50/1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "dumplings_frozen",
+    "name": "Uszka z kapustą i grzybami CARREFOUR 400 g",
+    "store": "Carrefour",
+    "old_price": 7.49,
+    "new_price": 6.49,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "opak.",
+    "image": "",
+    "image_file": ""
   },
   {
     "product_key": "bread",
@@ -2587,6 +5122,123 @@
     "image_file": ""
   },
   {
+    "product_key": "yogurt",
+    "name": "Jogurt Łakomisie (różne rodzaje) 113 g",
+    "store": "Netto",
+    "old_price": 3.09,
+    "new_price": 2.69,
+    "promo_text": "przy zakupie 4 szt.",
+    "min_quantity": 4,
+    "valid_until": "",
+    "pack": "23,81/1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "dumplings_frozen",
+    "name": "Łazanki z kapustą i grzybami CARREFOUR 400 g",
+    "store": "Carrefour",
+    "old_price": 7.45,
+    "new_price": 6.49,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "opak.",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "bacon",
+    "name": "Boczek wędzony Lardons Bell 150 g",
+    "store": "Netto",
+    "old_price": 7.99,
+    "new_price": 6.99,
+    "promo_text": "12% taniej",
+    "min_quantity": 1,
+    "valid_until": "6.12-12.12.2026",
+    "pack": "46.60/1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "mayonnaise",
+    "name": "Majonez wegański Develey 390 ml",
+    "store": "Netto",
+    "old_price": 7.99,
+    "new_price": 6.99,
+    "promo_text": "12% TANIEJ",
+    "min_quantity": 1,
+    "valid_until": "Od czwartku 3.12 do środy 23.12.2026",
+    "pack": "17,92/1 l",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "ground_beef",
+    "name": "Mięso mielone wołowe Sztuka Mięsa 400 g",
+    "store": "Netto",
+    "old_price": 18.19,
+    "new_price": 15.99,
+    "promo_text": "Produkt polski",
+    "min_quantity": 1,
+    "valid_until": "6.12-13.12.2026",
+    "pack": "39.98/1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "frankfurters",
+    "name": "Kiełbasa parówkowa STANISŁAWÓW",
+    "store": "Carrefour",
+    "old_price": 1.69,
+    "new_price": 1.49,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "cream_cheese",
+    "name": "Serek puszysty Almette (różne rodzaje) 150 g",
+    "store": "Netto",
+    "old_price": 6.79,
+    "new_price": 5.99,
+    "promo_text": "przy zakupie 2 szt.",
+    "min_quantity": 2,
+    "valid_until": "6.12.2026 do 13.12.2026",
+    "pack": "1 szt.",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "flour",
+    "name": "Mąka ziemniaczana Mamone 1 kg",
+    "store": "Netto",
+    "old_price": 6.79,
+    "new_price": 5.99,
+    "promo_text": "11% taniej",
+    "min_quantity": 1,
+    "valid_until": "6.12-13.12.2026",
+    "pack": "",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "tomato",
+    "name": "Pomidor malinowy 600 g, 1 opak.",
+    "store": "Netto",
+    "old_price": 16.99,
+    "new_price": 14.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "6.12–13.12.2026",
+    "pack": "24.98/1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "bread",
     "name": "Bułka pasterska, 90 g",
     "store": "Biedronka",
@@ -2596,6 +5248,123 @@
     "min_quantity": 5,
     "valid_until": "03.12-06.12",
     "pack": "90 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "canned_tuna",
+    "name": "Tuńczyk jednolity Navito w sosie własnym 3×80 g",
+    "store": "Netto",
+    "old_price": 9.59,
+    "new_price": 8.49,
+    "promo_text": "11% taniej",
+    "min_quantity": 1,
+    "valid_until": "6.12–13.12.2026",
+    "pack": "35,38 PLN/1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "canned_tuna",
+    "name": "Tuńczyk jednolity Navito w oleju roślinnym 3×80 g",
+    "store": "Netto",
+    "old_price": 9.59,
+    "new_price": 8.49,
+    "promo_text": "11% taniej",
+    "min_quantity": 1,
+    "valid_until": "6.12–13.12.2026",
+    "pack": "35,38 PLN/1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "butter",
+    "name": "Masło z łukowa Lumiko 200 g",
+    "store": "Netto",
+    "old_price": 4.39,
+    "new_price": 3.89,
+    "promo_text": "11% taniej, dostępne w wybranych sklepach",
+    "min_quantity": 1,
+    "valid_until": "6.12–13.12.2026",
+    "pack": "19.45/1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "shrimp",
+    "name": "Krewetki białe gotowane SuperFish 200 g",
+    "store": "Netto",
+    "old_price": 21.99,
+    "new_price": 19.49,
+    "promo_text": "11% TANIEJ",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "97.45/1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "flour",
+    "name": "Mąka uniwersalna bezglutenowa SCHÄR 1 kg",
+    "store": "Carrefour",
+    "old_price": 12.38,
+    "new_price": 10.99,
+    "promo_text": "11% taniej",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "white_fish",
+    "name": "Morszczuk argentyński filet bez skóry SuperFish 100 g",
+    "store": "Netto",
+    "old_price": 4.49,
+    "new_price": 3.99,
+    "promo_text": "11% TANIEJ",
+    "min_quantity": 1,
+    "valid_until": "od 6.12 do 9.12.2026",
+    "pack": "39.90/1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "chicken_wings",
+    "name": "Skrzydełka z kurczaka",
+    "store": "Carrefour",
+    "old_price": 8.99,
+    "new_price": 7.99,
+    "promo_text": "z apką Mój Carrefour, Kartą Seniora lub Kartą PAYBACK",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "herring",
+    "name": "Śledzie po kołobrzesku KAPITAN NAVI 800 g",
+    "store": "Carrefour",
+    "old_price": 17.99,
+    "new_price": 15.99,
+    "promo_text": "z apką Mój Carrefour, Kartą Seniora lub Kartą PAYBACK",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "19.99/kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "white_fish",
+    "name": "Miruna nowozelandzka filet bez skóry Family Fish 450 g",
+    "store": "Netto",
+    "old_price": 26.99,
+    "new_price": 23.99,
+    "promo_text": "11% taniej",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "53.31/1 kg",
     "image": "",
     "image_file": ""
   },
@@ -2626,6 +5395,19 @@
     "image_file": ""
   },
   {
+    "product_key": "herring",
+    "name": "Wiejskie filety śledziowe z cebulką w zalewie olejowej Corsarro 800 g/480 g",
+    "store": "Netto",
+    "old_price": 18.99,
+    "new_price": 16.99,
+    "promo_text": "10% TANIEJ",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "35.40/1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "bread",
     "name": "Chleb żytni 100% bez dodatku drożdży, 450 g",
     "store": "Biedronka",
@@ -2635,6 +5417,19 @@
     "min_quantity": 1,
     "valid_until": "07.12-13.12",
     "pack": "7.67 zł/kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "dumplings_frozen",
+    "name": "Uszka z mięsem CARREFOUR 400 g",
+    "store": "Carrefour",
+    "old_price": 7.79,
+    "new_price": 6.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "opak.",
     "image": "",
     "image_file": ""
   },
@@ -2756,6 +5551,19 @@
     "image_file": ""
   },
   {
+    "product_key": "milk",
+    "name": "Mleko w proszku ŁACIATE, 500 g",
+    "store": "Carrefour",
+    "old_price": 14.3,
+    "new_price": 12.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "25.98/kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "frozen_vegetables",
     "name": "Włoszczyzna mrożona w słupkach Mroźna Kraina, 450 g",
     "store": "Biedronka",
@@ -2769,6 +5577,32 @@
     "image_file": "biedronka_cf20fc2b8337.webp"
   },
   {
+    "product_key": "buckwheat",
+    "name": "Kasza gryczana KUPIEC 4 x 100 g",
+    "store": "Carrefour",
+    "old_price": 5.49,
+    "new_price": 4.99,
+    "promo_text": "TANIEJ (najniższa cena z 30 dni)",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "1.25/100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "mayonnaise",
+    "name": "Majonez KIELECKI 700 ml",
+    "store": "Carrefour",
+    "old_price": 10.99,
+    "new_price": 9.99,
+    "promo_text": "najniższa cena z 30 dni przed obniżką",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "14.27 zł/l",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "turkey",
     "name": "Golonka z indyka Auchan na wagę ok. 700g",
     "store": "Auchan",
@@ -2779,5 +5613,83 @@
     "image": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/be1d1aa5-3123-4eb3-ad5f-a781131bad06/500x500.jpg",
     "image_file": "auchan_00134009.webp",
     "valid_until": ""
+  },
+  {
+    "product_key": "mozzarella",
+    "name": "Ser Burrata 100 g",
+    "store": "Carrefour",
+    "old_price": 8.65,
+    "new_price": 7.99,
+    "promo_text": "Taniej",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "yogurt",
+    "name": "Jogurt naturalny SIMPL 180 g",
+    "store": "Carrefour",
+    "old_price": 1.05,
+    "new_price": 0.99,
+    "promo_text": "taniej",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "0.55/100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "tomato_paste",
+    "name": "Koncentrat pomidorowy CARREFOUR 190 g",
+    "store": "Carrefour",
+    "old_price": 3.48,
+    "new_price": 3.29,
+    "promo_text": "TANIEJ (najniższa cena z 30 dni)",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "1.73/100 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "herring",
+    "name": "Filety śledziowe XXL WIEJSKIE MIRKO 900 g/565 g",
+    "store": "Carrefour",
+    "old_price": 18.99,
+    "new_price": 17.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "31.84/kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "ketchup",
+    "name": "Ketchup WŁOCŁAWEK, KOTLIN 420-450 g różne rodzaje",
+    "store": "Carrefour",
+    "old_price": 5.79,
+    "new_price": 5.49,
+    "promo_text": "najniższa cena z 30 dni przed obniżką",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "12,20-13,07/kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "honey",
+    "name": "Miód wielokwiatowy HUZAR 900 g",
+    "store": "Carrefour",
+    "old_price": 19.99,
+    "new_price": 18.99,
+    "promo_text": "TANIEJ",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "21,10/kg",
+    "image": "",
+    "image_file": ""
   }
 ]

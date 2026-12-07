@@ -1,12 +1,15 @@
 {
-  "updated_at": "2026-12-07T22:11:44+00:00",
-  "deals": 215,
-  "photos": 92,
+  "updated_at": "2026-12-07T22:23:46+00:00",
+  "deals": 439,
+  "photos": 101,
   "stores": [
     "Aldi",
     "Auchan",
     "Biedronka",
+    "Carrefour",
     "Dino",
-    "Lidl"
+    "Kaufland",
+    "Lidl",
+    "Netto"
   ]
 }
