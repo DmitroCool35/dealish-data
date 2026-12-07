@@ -26,6 +26,19 @@
     "image_file": ""
   },
   {
+    "product_key": "banana",
+    "name": "Banany na wagę",
+    "store": "Biedronka",
+    "old_price": 6.99,
+    "new_price": 2.99,
+    "promo_text": "Tylko z aplikacją Moja Biedronka, limit 2 kg",
+    "min_quantity": 1,
+    "valid_until": "08.12",
+    "pack": "kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
     "product_key": "bell_pepper",
     "name": "Pomidory papryczkowe na wagę: czerwone, pomarańczowe",
     "store": "Biedronka",
@@ -152,19 +165,6 @@
     "min_quantity": 1,
     "valid_until": "7.12-9.12",
     "pack": "opak.",
-    "image": "",
-    "image_file": ""
-  },
-  {
-    "product_key": "banana",
-    "name": "Banany na wagę",
-    "store": "Biedronka",
-    "old_price": 6.99,
-    "new_price": 3.49,
-    "promo_text": "tylko w aplikacji Biedronka; limit łączny w okresie promocji 2 kg na konto MB",
-    "min_quantity": 1,
-    "valid_until": "04.12-06.12",
-    "pack": "kg",
     "image": "",
     "image_file": ""
   },
@@ -351,6 +351,19 @@
     "image_file": "biedronka_7f095957253c.webp"
   },
   {
+    "product_key": "milk",
+    "name": "Mleko UHT Wypasione Mlekovita 3,2%, 1 L",
+    "store": "Biedronka",
+    "old_price": 4.49,
+    "new_price": 2.25,
+    "promo_text": "z kartą Moja Biedronka, 3+3 gratis, limit dzienny 6 szt. gratis na kartę MB",
+    "min_quantity": 6,
+    "valid_until": "08.12-13.12",
+    "pack": "",
+    "image": "https://zakupy.biedronka.pl/dw/image/v2/BKFJ_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw64c0618d/images/hi-res/3D92F83E29EDC01CFCF9A54BFE3B96EC.jpg?sw=500&sh=500&sm=fit",
+    "image_file": "biedronka_f351c3428daa.webp"
+  },
+  {
     "product_key": "parmesan",
     "name": "Ser Grana Padano Gusto Bello, 200 g",
     "store": "Biedronka",
@@ -362,6 +375,19 @@
     "pack": "80.95 zł/kg",
     "image": "https://zakupy.biedronka.pl/dw/image/v2/BKFJ_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dwbd526b99/images/hi-res/26BE71BE73230FC8434CD77438686ED0.jpg?sw=500&sh=500&sm=fit",
     "image_file": "biedronka_e6c8060b801f.webp"
+  },
+  {
+    "product_key": "kielbasa",
+    "name": "Kiełbasa Podwawelska Kraina Wędlin",
+    "store": "Biedronka",
+    "old_price": 2.38,
+    "new_price": 1.29,
+    "promo_text": "z kartą Moja Biedronka, limit 3 kg dziennie",
+    "min_quantity": 1,
+    "valid_until": "08.12-09.12",
+    "pack": "100 g",
+    "image": "https://zakupy.biedronka.pl/dw/image/v2/BKFJ_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw779a7b8c/images/hi-res/CA004F5372D6EF129C740FC060B52C18.jpg?sw=500&sh=500&sm=fit",
+    "image_file": "biedronka_eaec19dae663.webp"
   },
   {
     "product_key": "apple",
@@ -521,6 +547,19 @@
   },
   {
     "product_key": "hard_cheese",
+    "name": "Ser żółty w plastrach Włoszczowa, 400 g: Gouda, Włoszczowski typu szwajcarskiego",
+    "store": "Biedronka",
+    "old_price": 14.99,
+    "new_price": 8.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "08.12-09.12",
+    "pack": "400 g",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "hard_cheese",
     "name": "PILOS Ser edam w plastrach, XXL",
     "store": "Lidl",
     "old_price": 29.89,
@@ -542,6 +581,19 @@
     "min_quantity": 1,
     "valid_until": "04.12-06.12",
     "pack": "1 kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "tomato",
+    "name": "Pomidory na gałązce na wagę",
+    "store": "Biedronka",
+    "old_price": 12.99,
+    "new_price": 7.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "kg",
     "image": "",
     "image_file": ""
   },
@@ -763,6 +815,19 @@
     "min_quantity": 3,
     "valid_until": "07.12-09.12",
     "pack": "12.90 zł/kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "milk",
+    "name": "Maślanka naturalna 1,5% Mleczna Dolina, 1 L",
+    "store": "Biedronka",
+    "old_price": 3.55,
+    "new_price": 2.37,
+    "promo_text": "2+1 gratis (cena po przeliczeniu)",
+    "min_quantity": 3,
+    "valid_until": "08.12-09.12",
+    "pack": "1 l",
     "image": "",
     "image_file": ""
   },
@@ -1003,6 +1068,19 @@
     "promo_text": "drugi 58% taniej, każda z 2 sztuk, z kartą lub apką Moja Biedronka",
     "min_quantity": 2,
     "valid_until": "07.12-13.12",
+    "pack": "19.80 zł/kg",
+    "image": "",
+    "image_file": ""
+  },
+  {
+    "product_key": "cream_cheese",
+    "name": "Serek Mascarpone Delikate 250 g",
+    "store": "Biedronka",
+    "old_price": 6.99,
+    "new_price": 4.96,
+    "promo_text": "z kartą Moja Biedronka, drugi 58% taniej (każda z 2 sztuk), limit dzienny 4 szt. na kartę MB",
+    "min_quantity": 2,
+    "valid_until": "08.12-13.12",
     "pack": "19.80 zł/kg",
     "image": "",
     "image_file": ""
@@ -1614,6 +1692,32 @@
     "pack": "7.98 zł/kg",
     "image": "https://zakupy.biedronka.pl/dw/image/v2/BKFJ_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw2fd1e73c/images/hi-res/31AAF09982A72A2B2506B58CDC641EB9.jpg?sw=500&sh=500&sm=fit",
     "image_file": "biedronka_7b222ad7b6b6.webp"
+  },
+  {
+    "product_key": "cottage_cheese",
+    "name": "Kozi serek twarogowy Delikate, 125 g",
+    "store": "Biedronka",
+    "old_price": 6.29,
+    "new_price": 5.03,
+    "promo_text": "z kartą Moja Biedronka, drugi 40% taniej, każda z 2 sztuk",
+    "min_quantity": 2,
+    "valid_until": "08.12-09.12",
+    "pack": "39.92 zł/kg",
+    "image": "https://zakupy.biedronka.pl/dw/image/v2/BKFJ_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw7524b144/images/hi-res/3845198EF58DCC92A2DE20E6F95E1479.jpg?sw=500&sh=500&sm=fit",
+    "image_file": "biedronka_607201019b70.webp"
+  },
+  {
+    "product_key": "cucumber",
+    "name": "Ogórek gruntowy na wagę",
+    "store": "Biedronka",
+    "old_price": 9.99,
+    "new_price": 7.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "kg",
+    "image": "",
+    "image_file": ""
   },
   {
     "product_key": "salami",
