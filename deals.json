@@ -42,48 +42,6 @@
     "group": "cooking"
   },
   {
-    "product_key": "extra_food",
-    "name": "za szt. Koncentrat napoju truskawka zero cukru Łowicz 0,5l",
-    "store": "Dino",
-    "old_price": 19.99,
-    "new_price": 4.99,
-    "promo_text": "przy zakupie 2 szt.",
-    "min_quantity": 2,
-    "valid_until": "",
-    "pack": "Koncentrat napoju truskawka zero cukru Łowicz 0,5l",
-    "image": "https://api.marketdino.pl/media/filer_public/b0/0d/b00d4d8b-eef6-419a-871b-78f8367608cc/5900397760202.png?v=1",
-    "image_file": "dino_428d5b82ca83.webp",
-    "group": "extra"
-  },
-  {
-    "product_key": "extra_food",
-    "name": "za szt. Koncentrat napoju malina zero cukru Łowicz 0,5l",
-    "store": "Dino",
-    "old_price": 19.99,
-    "new_price": 4.99,
-    "promo_text": "przy zakupie 2 szt.",
-    "min_quantity": 2,
-    "valid_until": "",
-    "pack": "Koncentrat napoju malina zero cukru Łowicz 0,5l",
-    "image": "https://api.marketdino.pl/media/filer_public/cb/22/cb22be83-7a0f-47e8-8e99-1d992f1e06b6/5900397760219.png?v=1",
-    "image_file": "dino_a9af4fe81d50.webp",
-    "group": "extra"
-  },
-  {
-    "product_key": "extra_food",
-    "name": "za szt. Koncentrat napoju pomarań zero cukru Łowicz 0,5l",
-    "store": "Dino",
-    "old_price": 19.99,
-    "new_price": 4.99,
-    "promo_text": "przy zakupie 2 szt.",
-    "min_quantity": 2,
-    "valid_until": "",
-    "pack": "Koncentrat napoju pomarań zero cukru Łowicz 0,5l",
-    "image": "https://api.marketdino.pl/media/filer_public/9d/67/9d677531-c21b-4966-a81a-a03affafde4c/5900397760226.png?v=1",
-    "image_file": "dino_a30cdde666cd.webp",
-    "group": "extra"
-  },
-  {
     "product_key": "orange",
     "name": "Pomarańcze, opak. 1,5 kg (różne rodzaje)",
     "store": "Biedronka",
@@ -224,20 +182,6 @@
     "group": "cooking"
   },
   {
-    "product_key": "extra_food",
-    "name": "za szt. Figurka Mikołaj z nadz chrupiącym Grześki 29g BN26",
-    "store": "Dino",
-    "old_price": 2.49,
-    "new_price": 1.19,
-    "promo_text": "przy zakupie 6 szt.",
-    "min_quantity": 6,
-    "valid_until": "",
-    "pack": "Figurka Mikołaj z nadz chrupiącym Grześki 29g BN26",
-    "image": "https://api.marketdino.pl/media/filer_public/39/c2/39c21325-1b0a-4b84-9c63-3f2c46c5daff/5900189011321-min.jpg?v=1",
-    "image_file": "dino_b18a89759789.webp",
-    "group": "extra"
-  },
-  {
     "product_key": "white_fish",
     "name": "GOLDEN SEAFOOD Polędwica z mintaja",
     "store": "Aldi",
@@ -348,6 +292,20 @@
     "image": "",
     "image_file": "",
     "group": "kitchen"
+  },
+  {
+    "product_key": "herbs_fresh",
+    "name": "Natka pietruszki 60g szt",
+    "store": "Dino",
+    "old_price": 3.99,
+    "new_price": 1.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "",
+    "image": "https://api.marketdino.pl/media/filer_public/5a/ed/5aede4b4-9059-47e8-915f-44f490bbfa10/291788.webp?v=1",
+    "image_file": "dino_14183e75a268.webp",
+    "group": "cooking"
   },
   {
     "product_key": "extra_food",
@@ -726,20 +684,6 @@
     "image": "",
     "image_file": "",
     "group": "cooking"
-  },
-  {
-    "product_key": "extra_food",
-    "name": "Napój niegaz. kakt alo wino Łatwogang Tymbark 0,5l",
-    "store": "Dino",
-    "old_price": 2.79,
-    "new_price": 1.45,
-    "promo_text": "",
-    "min_quantity": 1,
-    "valid_until": "",
-    "pack": "",
-    "image": "https://api.marketdino.pl/media/filer_public/e8/fe/e8fefeb9-33f2-481e-bc9e-1f95db90ecf0/b572260220_01-v02_1.png?v=1",
-    "image_file": "dino_4a5738f93c5e.webp",
-    "group": "extra"
   },
   {
     "product_key": "extra_food",
@@ -1454,34 +1398,6 @@
     "group": "cooking"
   },
   {
-    "product_key": "extra_food",
-    "name": "CENA BEZ PROMOCJI Figurka karm. w czek. Mikołaj Goplana 30g BN26",
-    "store": "Dino",
-    "old_price": 1.69,
-    "new_price": 1.01,
-    "promo_text": "przy zakupie 5 szt.",
-    "min_quantity": 5,
-    "valid_until": "",
-    "pack": "Figurka karm. w czek. Mikołaj Goplana 30g BN26",
-    "image": "https://api.marketdino.pl/media/filer_public/2c/17/2c17225b-7aee-433c-a5e0-3399b1d53f76/59071808-min.png?v=1",
-    "image_file": "dino_319ca520245a.webp",
-    "group": "extra"
-  },
-  {
-    "product_key": "extra_food",
-    "name": "CENA BEZ PROMOCJI Figurka karm. w czek. elf Goplana 30g BN26",
-    "store": "Dino",
-    "old_price": 1.69,
-    "new_price": 1.01,
-    "promo_text": "przy zakupie 5 szt.",
-    "min_quantity": 5,
-    "valid_until": "",
-    "pack": "Figurka karm. w czek. elf Goplana 30g BN26",
-    "image": "https://api.marketdino.pl/media/filer_public/8a/32/8a321c29-11b1-48cd-ab9d-e87f9051c955/59094142.png?v=1",
-    "image_file": "dino_58a9523562db.webp",
-    "group": "extra"
-  },
-  {
     "product_key": "kitchen",
     "name": "Multicooker Maestro MR-795 5 l, 26 programów",
     "store": "Biedronka",
@@ -1535,20 +1451,6 @@
     "pack": "kg",
     "image": "https://zakupy.biedronka.pl/dw/image/v2/BKFJ_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw4edf51d3/images/hi-res/BBE2F363324E0BAB0C8CAE17718CA55E.jpg?sw=500&sh=500&sm=fit",
     "image_file": "biedronka_cce23f301844.webp",
-    "group": "cooking"
-  },
-  {
-    "product_key": "orange",
-    "name": "Najlepsze okazje Pomarańcza siatka 1kg szt",
-    "store": "Dino",
-    "old_price": 4.99,
-    "new_price": 2.99,
-    "promo_text": "",
-    "min_quantity": 1,
-    "valid_until": "",
-    "pack": "Pomarańcza siatka 1kg szt",
-    "image": "https://api.marketdino.pl/media/filer_public/19/c6/19c6c745-b418-48ea-a500-6bfd6956412e/zasob_1.png?v=1",
-    "image_file": "dino_d653c4bce3a5.webp",
     "group": "cooking"
   },
   {
@@ -1875,34 +1777,6 @@
   },
   {
     "product_key": "extra_food",
-    "name": "Napój niegaz. jabłko gruszka Edward Warchocki 0,5l",
-    "store": "Dino",
-    "old_price": 3.99,
-    "new_price": 2.49,
-    "promo_text": "",
-    "min_quantity": 1,
-    "valid_until": "",
-    "pack": "",
-    "image": "https://api.marketdino.pl/media/filer_public/c7/6c/c76cfd59-3881-450a-8a28-4ce0e006f67f/5901886048825.png?v=1",
-    "image_file": "dino_880333bbacf0.webp",
-    "group": "extra"
-  },
-  {
-    "product_key": "extra_food",
-    "name": "Napój niegaz. truska. jago. Edward Warchocki 0,5l",
-    "store": "Dino",
-    "old_price": 3.99,
-    "new_price": 2.49,
-    "promo_text": "",
-    "min_quantity": 1,
-    "valid_until": "",
-    "pack": "",
-    "image": "https://api.marketdino.pl/media/filer_public/6c/6b/6c6b288e-ab59-43f1-909d-f6a91f63915a/5901886048863.png?v=1",
-    "image_file": "dino_945d1b4d4d35.webp",
-    "group": "extra"
-  },
-  {
-    "product_key": "extra_food",
     "name": "Napój gazowany sok 20% Hellena**, 1,25 l: biała, czerwona, czerwona Zero Cukru",
     "store": "Biedronka",
     "old_price": 4.79,
@@ -2063,7 +1937,7 @@
     "new_price": 189.0,
     "promo_text": "−36%",
     "min_quantity": 1,
-    "valid_until": 1796857200,
+    "valid_until": "09.12.2026",
     "pack": "",
     "image": "https://www.lidl.pl/assets/gcp065cc0aa53374471b5482e83fb2f5fed.png",
     "image_file": "lidl_100413352.webp",
@@ -2166,34 +2040,6 @@
     "image": "",
     "image_file": "",
     "group": "cooking"
-  },
-  {
-    "product_key": "extra_food",
-    "name": "za szt. Pierniki lukrowane na waflu Deliss 200g BN26",
-    "store": "Dino",
-    "old_price": 6.99,
-    "new_price": 4.49,
-    "promo_text": "przy zakupie 2 szt.",
-    "min_quantity": 2,
-    "valid_until": "",
-    "pack": "Pierniki lukrowane na waflu Deliss 200g BN26",
-    "image": "https://api.marketdino.pl/media/filer_public/66/80/6680ec9a-9737-4171-9109-241c7ad4705b/dino_06125_cz_bn_2026-_lukrowane-na-waflu_280x156mwiz_mk1.webp?v=1",
-    "image_file": "dino_d6c5515238d3.webp",
-    "group": "extra"
-  },
-  {
-    "product_key": "extra_food",
-    "name": "za szt. Pierniki na waflu w czekoladzie Deliss 200g BN26",
-    "store": "Dino",
-    "old_price": 6.99,
-    "new_price": 4.49,
-    "promo_text": "przy zakupie 2 szt.",
-    "min_quantity": 2,
-    "valid_until": "",
-    "pack": "Pierniki na waflu w czekoladzie Deliss 200g BN26",
-    "image": "https://api.marketdino.pl/media/filer_public/73/a6/73a654c2-0ef1-42ac-8619-cea20510fa1d/dino_06125_cz_bn_2026-_lukrowane-na-waflu_w_czekoladzie_280x156mm_wiz_mk1.webp?v=1",
-    "image_file": "dino_0404f7151eb4.webp",
-    "group": "extra"
   },
   {
     "product_key": "extra_food",
@@ -2392,20 +2238,6 @@
     "group": "cooking"
   },
   {
-    "product_key": "extra_food",
-    "name": "za szt. Cukierki Mommo Fruu Jutrzenka 200g BN26",
-    "store": "Dino",
-    "old_price": 5.99,
-    "new_price": 3.95,
-    "promo_text": "przy zakupie 2 szt.",
-    "min_quantity": 2,
-    "valid_until": "",
-    "pack": "Cukierki Mommo Fruu Jutrzenka 200g BN26",
-    "image": "https://api.marketdino.pl/media/filer_public/ec/06/ec06f7d4-6516-436d-90f0-e244023af445/5906525005870.png?v=1",
-    "image_file": "dino_7f1202b5b483.webp",
-    "group": "extra"
-  },
-  {
     "product_key": "frankfurters",
     "name": "Parówki wieprzowe Kraina Wędlin, 700 g",
     "store": "Biedronka",
@@ -2602,20 +2434,6 @@
     "group": "cooking"
   },
   {
-    "product_key": "broccoli",
-    "name": "Brokuł szt",
-    "store": "Dino",
-    "old_price": 5.99,
-    "new_price": 3.99,
-    "promo_text": "",
-    "min_quantity": 1,
-    "valid_until": "",
-    "pack": "",
-    "image": "https://api.marketdino.pl/media/filer_public/30/f0/30f0c39b-0586-43c4-a973-32a422753fad/291057.png?v=1",
-    "image_file": "dino_d57412f2669d.webp",
-    "group": "cooking"
-  },
-  {
     "product_key": "cabbage",
     "name": "K-STĄD TAKIE DOBRE Polska kapusta na gołąbki, luzem, 1 kg",
     "store": "Kaufland",
@@ -2753,20 +2571,6 @@
     "pack": "100 g",
     "image": "https://api.marketdino.pl/media/filer_public_thumbnails/filer_public/af/de/afdef99a-1e88-4a1f-8ca4-b04e6268ab47/row-1-column-2.png__800x1300_ALIAS-desktop_group_banner_format-WEBP_subsampling-2.webp?v=1",
     "image_file": "dino_d136da6c0cf6.webp",
-    "group": "extra"
-  },
-  {
-    "product_key": "extra_food",
-    "name": "za szt. Czekolada mleczna z całymi orzech Nussbeisser 100g",
-    "store": "Dino",
-    "old_price": 8.99,
-    "new_price": 5.99,
-    "promo_text": "przy zakupie 3 szt.",
-    "min_quantity": 3,
-    "valid_until": "",
-    "pack": "Czekolada mleczna z całymi orzech Nussbeisser 100g",
-    "image": "https://api.marketdino.pl/media/filer_public_thumbnails/filer_public/af/de/afdef99a-1e88-4a1f-8ca4-b04e6268ab47/row-1-column-2.png__800x1300_ALIAS-desktop_group_banner_format-WEBP_subsampling-2.webp?v=1",
-    "image_file": "dino_5dd8d9af3520.webp",
     "group": "extra"
   },
   {
@@ -3048,20 +2852,6 @@
     "image": "https://zakupy.biedronka.pl/dw/image/v2/BKFJ_PRD/on/demandware.static/-/Sites-PL_Master_Catalog/default/dw424e5774/images/hi-res/4C1FDE4E45B41EC1A283F7337709D959.jpg?sw=500&sh=500&sm=fit",
     "image_file": "biedronka_6d2d1d90abcd.webp",
     "group": "cooking"
-  },
-  {
-    "product_key": "extra_food",
-    "name": "CENA BEZ PROMOCJI Donut z polewą kakaową Stokson 54g",
-    "store": "Dino",
-    "old_price": 1.59,
-    "new_price": 1.06,
-    "promo_text": "przy zakupie 3 szt.",
-    "min_quantity": 3,
-    "valid_until": "",
-    "pack": "Donut z polewą kakaową Stokson 54g",
-    "image": "https://api.marketdino.pl/media/filer_public/20/8a/208af241-7909-4eea-b0d8-e4493ac0e0ad/2000000952307_1.png?v=1",
-    "image_file": "dino_a26f7565846e.webp",
-    "group": "extra"
   },
   {
     "product_key": "canned_tuna",
@@ -3358,20 +3148,6 @@
     "group": "cooking"
   },
   {
-    "product_key": "milk",
-    "name": "za szt. Mleko spożywcze świeże 2% Krasula 1l",
-    "store": "Dino",
-    "old_price": 2.89,
-    "new_price": 1.99,
-    "promo_text": "przy zakupie 3 szt.",
-    "min_quantity": 3,
-    "valid_until": "",
-    "pack": "Mleko spożywcze świeże 2% Krasula 1l",
-    "image": "https://api.marketdino.pl/media/filer_public/9a/93/9a935f52-4d6b-4072-aceb-6c7e2cc2e7ab/9776.png?v=1",
-    "image_file": "dino_77df6639c1c2.webp",
-    "group": "cooking"
-  },
-  {
     "product_key": "ham",
     "name": "KRAKUS Szynka eksportowa różne rodzaje 120/100 g opakowanie",
     "store": "Kaufland",
@@ -3568,20 +3344,6 @@
     "group": "cooking"
   },
   {
-    "product_key": "extra_food",
-    "name": "za szt. Herbata czarna ekspresowa Saga 90x1,4g",
-    "store": "Dino",
-    "old_price": 9.99,
-    "new_price": 6.95,
-    "promo_text": "przy zakupie 2 szt.",
-    "min_quantity": 2,
-    "valid_until": "",
-    "pack": "Herbata czarna ekspresowa Saga 90x1,4g",
-    "image": "https://api.marketdino.pl/media/filer_public/d9/c8/d9c8efca-c1ef-4a69-9ebc-bf79f21e3bb8/5063270130735.png?v=1",
-    "image_file": "dino_f3eb73cde6b0.webp",
-    "group": "extra"
-  },
-  {
     "product_key": "ham",
     "name": "Sokołów Szynka klasyczna gotowana 100 g",
     "store": "Kaufland",
@@ -3747,20 +3509,6 @@
     "image": "https://www.lidl.pl/assets/gcpfe2229183b4548d9a492930206a708cc.jpg",
     "image_file": "lidl_800013941.webp",
     "group": "kitchen"
-  },
-  {
-    "product_key": "extra_food",
-    "name": "za szt. Kawa rozpuszczalna Classic Nescafe 200g",
-    "store": "Dino",
-    "old_price": 36.99,
-    "new_price": 25.89,
-    "promo_text": "przy zakupie 2 szt.",
-    "min_quantity": 2,
-    "valid_until": "",
-    "pack": "Kawa rozpuszczalna Classic Nescafe 200g",
-    "image": "https://api.marketdino.pl/media/filer_public/c4/82/c48297fc-8daf-48c5-b4a2-4941f628408f/7613031918881.png?v=1",
-    "image_file": "dino_c643c2585f99.webp",
-    "group": "extra"
   },
   {
     "product_key": "shrimp",
@@ -4154,20 +3902,6 @@
     "group": "cooking"
   },
   {
-    "product_key": "extra_food",
-    "name": "za szt. Figurki Mikołaj Inco 100g BN26",
-    "store": "Dino",
-    "old_price": 4.79,
-    "new_price": 3.45,
-    "promo_text": "przy zakupie 3 szt.",
-    "min_quantity": 3,
-    "valid_until": "",
-    "pack": "Figurki Mikołaj Inco 100g BN26",
-    "image": "https://api.marketdino.pl/media/filer_public/af/b5/afb5a722-5164-499a-b0fc-9f3ec53e87af/5901812694157.jpg?v=1",
-    "image_file": "dino_076b98b6246d.webp",
-    "group": "extra"
-  },
-  {
     "product_key": "pork_chop",
     "name": "Schab wieprzowy Sztuka Mięsa Mega Paka 1 kg",
     "store": "Netto",
@@ -4278,20 +4012,6 @@
     "image": "",
     "image_file": "",
     "group": "cooking"
-  },
-  {
-    "product_key": "extra_food",
-    "name": "Kawa ziarnista Blend Rio De Brass 1,1kg",
-    "store": "Dino",
-    "old_price": 59.99,
-    "new_price": 43.59,
-    "promo_text": "",
-    "min_quantity": 1,
-    "valid_until": "",
-    "pack": "",
-    "image": "https://api.marketdino.pl/media/filer_public/29/96/29967f09-b7f4-4986-8306-f26520f3dce5/wizualizacja_rio_de_brass_front.jpg?v=1",
-    "image_file": "dino_61a754a073ee.webp",
-    "group": "extra"
   },
   {
     "product_key": "hard_cheese",
@@ -4698,34 +4418,6 @@
     "group": "extra"
   },
   {
-    "product_key": "extra_food",
-    "name": "za szt. Napój energet. classic Tiger 250ml puszka",
-    "store": "Dino",
-    "old_price": 2.49,
-    "new_price": 1.85,
-    "promo_text": "przy zakupie 4 szt.",
-    "min_quantity": 4,
-    "valid_until": "",
-    "pack": "Napój energet. classic Tiger 250ml puszka",
-    "image": "https://api.marketdino.pl/media/filer_public_thumbnails/filer_public/06/45/06454b1b-274f-4d45-a2e8-4f055224fff6/tlo-kafelka-01_6.png__800x1300_ALIAS-desktop_group_banner_format-WEBP_subsampling-2.webp?v=1",
-    "image_file": "dino_4a49ee75c597.webp",
-    "group": "extra"
-  },
-  {
-    "product_key": "extra_food",
-    "name": "za szt. Napój gaz Tiger classic placebo b/kof 250ml puszka",
-    "store": "Dino",
-    "old_price": 2.49,
-    "new_price": 1.85,
-    "promo_text": "przy zakupie 4 szt.",
-    "min_quantity": 4,
-    "valid_until": "",
-    "pack": "Napój gaz Tiger classic placebo b/kof 250ml puszka",
-    "image": "https://api.marketdino.pl/media/filer_public/76/cd/76cd59e7-33f5-4bb2-b56e-2c050aedfb9b/dd79684fe478cd01191d63864be9d4bae02a55d854413d11520ea01076d724dd1701435264774221.png?v=1",
-    "image_file": "dino_46afead9f5ef.webp",
-    "group": "extra"
-  },
-  {
     "product_key": "dumplings_frozen",
     "name": "Pierogi Twoje Bistro** (różne rodzaje) 400 g",
     "store": "Netto",
@@ -4738,20 +4430,6 @@
     "image": "",
     "image_file": "",
     "group": "cooking"
-  },
-  {
-    "product_key": "extra_food",
-    "name": "za szt. Praliny z nadz mlecznym w siatce Millano 150g BN26",
-    "store": "Dino",
-    "old_price": 7.99,
-    "new_price": 5.95,
-    "promo_text": "przy zakupie 2 szt.",
-    "min_quantity": 2,
-    "valid_until": "",
-    "pack": "Praliny z nadz mlecznym w siatce Millano 150g BN26",
-    "image": "https://api.marketdino.pl/media/filer_public/26/1b/261b5841-9904-4d7c-9eba-c5e317166634/5903228107504_1.png?v=1",
-    "image_file": "dino_110ed7e292ab.webp",
-    "group": "extra"
   },
   {
     "product_key": "yogurt",
@@ -4873,7 +4551,7 @@
     "new_price": 299.0,
     "promo_text": "−25%",
     "min_quantity": 1,
-    "valid_until": 1796857200,
+    "valid_until": "09.12.2026",
     "pack": "",
     "image": "https://www.lidl.pl/assets/gcp6e609945d0074e919407d0ec2228d9c7.png",
     "image_file": "lidl_100409164.webp",
@@ -5831,6 +5509,76 @@
     "group": "cooking"
   },
   {
+    "product_key": "extra_food",
+    "name": "Napój energet. mojito Black zero 250ml puszka",
+    "store": "Dino",
+    "old_price": 2.99,
+    "new_price": 2.29,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "",
+    "image": "https://api.marketdino.pl/media/filer_public/3c/60/3c605eb5-1db5-4394-a6c3-228e2b383c16/czarna_puszka_energetyka_mojito_zero_sugar.png?v=1",
+    "image_file": "dino_8b5a3417616c.webp",
+    "group": "extra"
+  },
+  {
+    "product_key": "extra_food",
+    "name": "Napój energet. mango Black 250ml puszka",
+    "store": "Dino",
+    "old_price": 2.99,
+    "new_price": 2.29,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "",
+    "image": "https://api.marketdino.pl/media/filer_public/50/25/5025b119-475e-47ad-a5fd-591a584cc571/czarna_puszka_energetyka_mango_na_przezroczystym_tle.png?v=1",
+    "image_file": "dino_61e5bf94b1e5.webp",
+    "group": "extra"
+  },
+  {
+    "product_key": "extra_food",
+    "name": "Napój energet. strawberry Black 250ml puszka",
+    "store": "Dino",
+    "old_price": 2.99,
+    "new_price": 2.29,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "",
+    "image": "https://api.marketdino.pl/media/filer_public/05/57/0557b215-4c64-4456-adf8-b1e52073649f/5901861002613.png?v=1",
+    "image_file": "dino_18c9c7e578d5.webp",
+    "group": "extra"
+  },
+  {
+    "product_key": "extra_food",
+    "name": "Napój energet. coolwave Black 250ml puszka",
+    "store": "Dino",
+    "old_price": 2.99,
+    "new_price": 2.29,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "",
+    "image": "https://api.marketdino.pl/media/filer_public/66/9e/669e769a-5d1d-45bb-a5bd-3912379589aa/czarna_puszka_energetyczna_bladek_coolwave.png?v=1",
+    "image_file": "dino_88f1433c7fad.webp",
+    "group": "extra"
+  },
+  {
+    "product_key": "extra_food",
+    "name": "Napój energet. citrus Black 250ml puszka",
+    "store": "Dino",
+    "old_price": 2.99,
+    "new_price": 2.29,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "",
+    "image": "https://api.marketdino.pl/media/filer_public/20/42/20425fbe-2557-4865-95c3-ff9357d6faa4/czarna_puszka_energii_black_citrus.png?v=1",
+    "image_file": "dino_c2a8bf6c012d.webp",
+    "group": "extra"
+  },
+  {
     "product_key": "frozen_vegetables",
     "name": "Szpinak rozdrobniony Hortex 450 g",
     "store": "Netto",
@@ -5899,6 +5647,20 @@
     "image": "",
     "image_file": "",
     "group": "extra"
+  },
+  {
+    "product_key": "pork_chop",
+    "name": "Schab wieprzowy z kością, schłodzony",
+    "store": "Dino",
+    "old_price": 12.99,
+    "new_price": 9.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "",
+    "image": "https://api.marketdino.pl/media/filer_public/86/5b/865b0e69-4c6d-4d15-9a7f-270785731a8a/schab_z_koscia_72993_1_copy.webp?v=1",
+    "image_file": "dino_4bda8f974730.webp",
+    "group": "cooking"
   },
   {
     "product_key": "dumplings_frozen",
@@ -6153,6 +5915,20 @@
     "group": "cooking"
   },
   {
+    "product_key": "kitchen",
+    "name": "TEFAL Grill kontaktowy OptiGrill, 2000 W, GC7P08",
+    "store": "Lidl",
+    "old_price": 359.0,
+    "new_price": 279.0,
+    "promo_text": "−22%",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "",
+    "image": "https://www.lidl.pl/assets/gcp159f5fd4b1c647d5a2146c0311a52473.jpeg",
+    "image_file": "lidl_100376984.webp",
+    "group": "kitchen"
+  },
+  {
     "product_key": "cottage_cheese",
     "name": "Twaróg półtłusty 3-krotnie mielony Maluta 200 g",
     "store": "Netto",
@@ -6335,20 +6111,6 @@
     "group": "cooking"
   },
   {
-    "product_key": "extra_food",
-    "name": "za szt. Pierniki nadziewane Deliss 300g",
-    "store": "Dino",
-    "old_price": 6.39,
-    "new_price": 4.99,
-    "promo_text": "przy zakupie 2 szt.",
-    "min_quantity": 2,
-    "valid_until": "",
-    "pack": "Pierniki nadziewane Deliss 300g",
-    "image": "https://api.marketdino.pl/media/filer_public/06/18/06187150-5d3a-4985-9e1e-079deab9ef76/5901912623941.png?v=1",
-    "image_file": "dino_fae38885d1a5.webp",
-    "group": "extra"
-  },
-  {
     "product_key": "shrimp",
     "name": "Krewetki surowe 30/40 NORSO, opakowanie MAP",
     "store": "Carrefour",
@@ -6374,20 +6136,6 @@
     "pack": "100 g",
     "image": "https://api.marketdino.pl/media/filer_public_thumbnails/filer_public/a3/0f/a30fb384-8f28-43fa-94d9-58bdea78daa3/row-1-column-1.png__800x1300_ALIAS-desktop_group_banner_format-WEBP_subsampling-2.webp?v=1",
     "image_file": "dino_93643922f287.webp",
-    "group": "extra"
-  },
-  {
-    "product_key": "extra_food",
-    "name": "za szt. Bombonierka Ferrero Rocher 100g",
-    "store": "Dino",
-    "old_price": 15.99,
-    "new_price": 12.49,
-    "promo_text": "przy zakupie 2 szt.",
-    "min_quantity": 2,
-    "valid_until": "",
-    "pack": "Bombonierka Ferrero Rocher 100g",
-    "image": "https://api.marketdino.pl/media/filer_public_thumbnails/filer_public/a3/0f/a30fb384-8f28-43fa-94d9-58bdea78daa3/row-1-column-1.png__800x1300_ALIAS-desktop_group_banner_format-WEBP_subsampling-2.webp?v=1",
-    "image_file": "dino_bc2106b7cf81.webp",
     "group": "extra"
   },
   {
@@ -6546,16 +6294,16 @@
   },
   {
     "product_key": "extra_food",
-    "name": "Napój niegazowany Kubuś Waterrr 2 rodzaje, 0,5 l",
+    "name": "Napój niegazowany Kubuś Waterrr 2 rodzaje, 0.5 l",
     "store": "Dino",
     "old_price": 3.69,
     "new_price": 2.89,
     "promo_text": "przy zakupie 3 szt.",
     "min_quantity": 3,
     "valid_until": "",
-    "pack": "2 rodzaje, 0,5 l",
+    "pack": "2 rodzaje, 0.5 l",
     "image": "https://api.marketdino.pl/media/filer_public_thumbnails/filer_public/4a/40/4a402550-61e1-4396-a706-b9453dd0b621/waterrrr.png__800x1300_ALIAS-desktop_group_banner_format-WEBP_subsampling-2.webp?v=1",
-    "image_file": "dino_eb951d0bc611.webp",
+    "image_file": "dino_98becfb33ff4.webp",
     "group": "extra"
   },
   {
@@ -6852,6 +6600,20 @@
     "group": "extra"
   },
   {
+    "product_key": "yogurt",
+    "name": "Jogurt naturalny śmietankowy gęsty Bakoma 250g",
+    "store": "Dino",
+    "old_price": 2.99,
+    "new_price": 2.39,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "",
+    "image": "https://api.marketdino.pl/media/filer_public/00/75/0075168b-6fe5-417b-8ac3-672772baf0ca/jogurt_naturalny_bakomaa.png?v=1",
+    "image_file": "dino_26e69abb5d1b.webp",
+    "group": "cooking"
+  },
+  {
     "product_key": "extra_food",
     "name": "Ludek piernikowy 43 g",
     "store": "Netto",
@@ -6919,20 +6681,6 @@
     "pack": "200 g",
     "image": "https://api.marketdino.pl/media/filer_public_thumbnails/filer_public/56/6f/566ff94f-cec5-4843-920f-38f399c9a961/tlo-kafelka-01_5.png__800x1300_ALIAS-desktop_group_banner_format-WEBP_subsampling-2.webp?v=1",
     "image_file": "dino_67af88e6d6f9.webp",
-    "group": "cooking"
-  },
-  {
-    "product_key": "butter",
-    "name": "za szt. Masło ekstra 82% Krasula 200g",
-    "store": "Dino",
-    "old_price": 4.99,
-    "new_price": 3.99,
-    "promo_text": "przy zakupie 2 szt.",
-    "min_quantity": 2,
-    "valid_until": "",
-    "pack": "Masło ekstra 82% Krasula 200g",
-    "image": "https://api.marketdino.pl/media/filer_public_thumbnails/filer_public/56/6f/566ff94f-cec5-4843-920f-38f399c9a961/tlo-kafelka-01_5.png__800x1300_ALIAS-desktop_group_banner_format-WEBP_subsampling-2.webp?v=1",
-    "image_file": "dino_0d0409bf8c01.webp",
     "group": "cooking"
   },
   {
@@ -7418,7 +7166,7 @@
     "new_price": 39.99,
     "promo_text": "−20%",
     "min_quantity": 1,
-    "valid_until": 1796857200,
+    "valid_until": "09.12.2026",
     "pack": "",
     "image": "https://www.lidl.pl/assets/gcpfe7c84912c604f079c40885891f1b60b.png",
     "image_file": "lidl_100413747.webp",
@@ -7562,20 +7310,6 @@
     "image": "",
     "image_file": "",
     "group": "kitchen"
-  },
-  {
-    "product_key": "kielbasa",
-    "name": "Kiełbasa Biesiadna",
-    "store": "Dino",
-    "old_price": 15.99,
-    "new_price": 12.99,
-    "promo_text": "",
-    "min_quantity": 1,
-    "valid_until": "",
-    "pack": "",
-    "image": "https://api.marketdino.pl/media/filer_public/43/21/43219f4e-40cc-486d-8a7e-90bdee69fde9/kielbasa_biesiadna_73874_pop_copy.webp?v=1",
-    "image_file": "dino_caae66ff40b4.webp",
-    "group": "cooking"
   },
   {
     "product_key": "hard_cheese",
@@ -8611,20 +8345,6 @@
     "group": "cooking"
   },
   {
-    "product_key": "pork_chop",
-    "name": "Schab wieprzowy z kością, schłodzony",
-    "store": "Dino",
-    "old_price": 12.99,
-    "new_price": 10.99,
-    "promo_text": "",
-    "min_quantity": 1,
-    "valid_until": "",
-    "pack": "",
-    "image": "https://api.marketdino.pl/media/filer_public/86/5b/865b0e69-4c6d-4d15-9a7f-270785731a8a/schab_z_koscia_72993_1_copy.webp?v=1",
-    "image_file": "dino_4bda8f974730.webp",
-    "group": "cooking"
-  },
-  {
     "product_key": "extra_food",
     "name": "Krokiety z kapustą i grzybami CARREFOUR 1 kg",
     "store": "Carrefour",
@@ -9076,20 +8796,6 @@
     "pack": "29.98/1 kg",
     "image": "",
     "image_file": "",
-    "group": "cooking"
-  },
-  {
-    "product_key": "salami",
-    "name": "Salami Rogal",
-    "store": "Dino",
-    "old_price": 38.49,
-    "new_price": 32.99,
-    "promo_text": "",
-    "min_quantity": 1,
-    "valid_until": "",
-    "pack": "",
-    "image": "https://api.marketdino.pl/media/filer_public/51/00/5100a568-49ca-466e-b497-d2abf71192cf/bankietowe_salami_rogal_74275_copy.webp?v=1",
-    "image_file": "dino_a3127fe60d83.webp",
     "group": "cooking"
   },
   {
@@ -9665,6 +9371,48 @@
     "group": "cooking"
   },
   {
+    "product_key": "kielbasa",
+    "name": "Kiełbasa Śląska extra 0,57kg",
+    "store": "Dino",
+    "old_price": 14.81,
+    "new_price": 13.1,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "",
+    "image": "https://api.marketdino.pl/media/filer_public/d0/79/d079337c-1203-4ac4-9478-04072a7e737e/kielbasa_slaska_extra_pak_deska_copy.webp?v=1",
+    "image_file": "dino_cdaa41550349.webp",
+    "group": "cooking"
+  },
+  {
+    "product_key": "kielbasa",
+    "name": "Kiełbasa Śląska extra",
+    "store": "Dino",
+    "old_price": 25.99,
+    "new_price": 22.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "",
+    "image": "https://api.marketdino.pl/media/filer_public/c5/ba/c5ba8bce-41f8-46f6-8d1c-4509d0c5ecb9/kielbasa_slaska_ekstra_73856b_copy.png?v=1",
+    "image_file": "dino_00ccfbe765cd.webp",
+    "group": "cooking"
+  },
+  {
+    "product_key": "pork_neck",
+    "name": "Karkówka wieprzowa bez kości, schłodzona",
+    "store": "Dino",
+    "old_price": 21.99,
+    "new_price": 19.49,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "",
+    "image": "https://api.marketdino.pl/media/filer_public/e3/31/e33106ff-cfaf-4103-896c-c6528660e6ef/karkowka_73003_1_copy.webp?v=1",
+    "image_file": "dino_17db5d905a36.webp",
+    "group": "cooking"
+  },
+  {
     "product_key": "bread",
     "name": "Bułka z żółtym serem, 70 g",
     "store": "Biedronka",
@@ -9760,20 +9508,6 @@
     "pack": "",
     "image": "",
     "image_file": "",
-    "group": "cooking"
-  },
-  {
-    "product_key": "ham",
-    "name": "Szynka wieprzowa bez kości, schłodzona",
-    "store": "Dino",
-    "old_price": 17.99,
-    "new_price": 15.99,
-    "promo_text": "",
-    "min_quantity": 1,
-    "valid_until": "",
-    "pack": "",
-    "image": "https://api.marketdino.pl/media/filer_public/e7/9e/e79ed4ff-ddf9-4f94-887f-be37d1ad8555/szynka_25_styczen72916_1_copy.webp?v=1",
-    "image_file": "dino_54ce78030416.webp",
     "group": "cooking"
   },
   {
@@ -10109,6 +9843,20 @@
     "pack": "200 g",
     "image": "",
     "image_file": "",
+    "group": "cooking"
+  },
+  {
+    "product_key": "berries",
+    "name": "Borówka amerykańska 300g szt",
+    "store": "Dino",
+    "old_price": 19.99,
+    "new_price": 17.99,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "",
+    "pack": "",
+    "image": "https://api.marketdino.pl/media/filer_public/47/d2/47d237f9-df12-4028-be4c-b77cf220f48c/295770_hero_1.png?v=1",
+    "image_file": "dino_ede1712000ac.webp",
     "group": "cooking"
   },
   {

@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-14T18:00:27+00:00",
-  "deals": 742,
-  "photos": 182,
+  "updated_at": "2026-12-14T22:24:51+00:00",
+  "deals": 724,
+  "photos": 164,
   "stores": [
     "Aldi",
     "Auchan",
@@ -26,13 +26,13 @@
       "last30": 182
     },
     "Lidl": {
-      "last30": 32
+      "last30": 33
     },
     "Aldi": {
       "last30": 37
     },
     "Dino": {
-      "last30": 96
+      "last30": 109
     },
     "Auchan": {
       "last30": 38
