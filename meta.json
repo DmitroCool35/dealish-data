@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-07T22:40:24+00:00",
-  "deals": 439,
-  "photos": 100,
+  "updated_at": "2026-12-14T18:00:27+00:00",
+  "deals": 742,
+  "photos": 182,
   "stores": [
     "Aldi",
     "Auchan",
@@ -14,28 +14,28 @@
   ],
   "stats": {
     "Netto": {
-      "last30": 68
+      "last30": 159
     },
     "Biedronka": {
-      "last30": 157
+      "last30": 386
     },
     "Carrefour": {
-      "last30": 90
+      "last30": 217
     },
     "Kaufland": {
-      "last30": 66
+      "last30": 182
     },
     "Lidl": {
-      "last30": 9
+      "last30": 32
     },
     "Aldi": {
-      "last30": 15
+      "last30": 37
     },
     "Dino": {
-      "last30": 20
+      "last30": 96
     },
     "Auchan": {
-      "last30": 14
+      "last30": 38
     }
   }
 }
