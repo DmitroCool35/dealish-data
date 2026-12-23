@@ -160,22 +160,6 @@
     "group": "cooking"
   },
   {
-    "product_key": "chicken_breast",
-    "name": "Kuřecí prsní řízky, cena za 1 kg",
-    "store": "Billa",
-    "old_price": 219.0,
-    "new_price": 89.9,
-    "promo_text": "",
-    "min_quantity": 1,
-    "valid_until": "16.12–24.12",
-    "valid_to": "2026-12-24",
-    "fetched": "2026-12-23",
-    "pack": "kg",
-    "image": "",
-    "image_file": "",
-    "group": "cooking"
-  },
-  {
     "product_key": "extra_food",
     "name": "Relax 100% džus 1l",
     "store": "Albert",
@@ -299,22 +283,6 @@
     "valid_to": "2026-12-24",
     "fetched": "2026-12-23",
     "pack": "340 g",
-    "image": "",
-    "image_file": "",
-    "group": "cooking"
-  },
-  {
-    "product_key": "pickles",
-    "name": "Znojmia Okurky 5-7 cm 520/260 g",
-    "store": "Billa",
-    "old_price": 59.9,
-    "new_price": 27.9,
-    "promo_text": "",
-    "min_quantity": 2,
-    "valid_until": "16.12–24.12",
-    "valid_to": "2026-12-24",
-    "fetched": "2026-12-23",
-    "pack": "ks",
     "image": "",
     "image_file": "",
     "group": "cooking"
@@ -461,22 +429,6 @@
     "pack": "1 sadu",
     "image": "https://kaufland.media.schwarz/is/image/schwarz/4066627987137_CZ_P",
     "image_file": "cz_kaufland_20977546.webp",
-    "group": "extra"
-  },
-  {
-    "product_key": "extra_food",
-    "name": "Lindor Pralinky 200 g, více druhů",
-    "store": "Billa",
-    "old_price": 269.9,
-    "new_price": 129.9,
-    "promo_text": "s kartou BILLA klub",
-    "min_quantity": 1,
-    "valid_until": "21.12–24.12",
-    "valid_to": "2026-12-24",
-    "fetched": "2026-12-23",
-    "pack": "100 g = 64,95 Kč s Klubem / 134,95 Kč bez Klubu",
-    "image": "",
-    "image_file": "",
     "group": "extra"
   },
   {
@@ -785,32 +737,32 @@
   },
   {
     "product_key": "extra_food",
-    "name": "Lindt Lindor Pralinky 200 g",
+    "name": "Pfanner 100% džus 1 l",
     "store": "Billa",
-    "old_price": 269.9,
-    "new_price": 134.95,
+    "old_price": 59.9,
+    "new_price": 29.95,
     "promo_text": "",
-    "min_quantity": 1,
+    "min_quantity": 2,
     "valid_until": "16.12–24.12",
     "valid_to": "2026-12-24",
     "fetched": "2026-12-23",
-    "pack": "100 g",
+    "pack": "1 l",
     "image": "",
     "image_file": "",
     "group": "extra"
   },
   {
     "product_key": "extra_food",
-    "name": "Pfanner 100% džus 1 l",
+    "name": "Lindt Lindor Pralinky 200 g",
     "store": "Billa",
-    "old_price": 59.9,
-    "new_price": 29.95,
+    "old_price": 269.9,
+    "new_price": 134.95,
     "promo_text": "",
-    "min_quantity": 1,
+    "min_quantity": 2,
     "valid_until": "16.12–24.12",
     "valid_to": "2026-12-24",
     "fetched": "2026-12-23",
-    "pack": "1 l",
+    "pack": "100 g",
     "image": "",
     "image_file": "",
     "group": "extra"
@@ -974,22 +926,6 @@
     "image": "",
     "image_file": "",
     "group": "extra"
-  },
-  {
-    "product_key": "frozen_vegetables",
-    "name": "Hamé Zeleninová směs 530 g",
-    "store": "Tesco",
-    "old_price": 75.9,
-    "new_price": 39.9,
-    "promo_text": "s kartou Clubcard",
-    "min_quantity": 1,
-    "valid_until": "16.12–24.12",
-    "valid_to": "2026-12-24",
-    "fetched": "2026-12-23",
-    "pack": "",
-    "image": "",
-    "image_file": "",
-    "group": "cooking"
   },
   {
     "product_key": "rice",
@@ -2737,22 +2673,6 @@
   },
   {
     "product_key": "salmon",
-    "name": "Losos filet s kůží chlazený, cena za 100 g",
-    "store": "Billa",
-    "old_price": 49.0,
-    "new_price": 29.9,
-    "promo_text": "",
-    "min_quantity": 1,
-    "valid_until": "16.12–24.12",
-    "valid_to": "2026-12-24",
-    "fetched": "2026-12-23",
-    "pack": "100 g",
-    "image": "",
-    "image_file": "",
-    "group": "cooking"
-  },
-  {
-    "product_key": "salmon",
     "name": "Tesco Losos obecný filet s kůží 100 g",
     "store": "Tesco",
     "old_price": 53.9,
@@ -3408,22 +3328,6 @@
     "group": "extra"
   },
   {
-    "product_key": "cream",
-    "name": "Želetava Smetanito Giga 200 g, dva druhy",
-    "store": "Tesco",
-    "old_price": 68.9,
-    "new_price": 43.9,
-    "promo_text": "s kartou Clubcard",
-    "min_quantity": 1,
-    "valid_until": "16.12–24.12",
-    "valid_to": "2026-12-24",
-    "fetched": "2026-12-23",
-    "pack": "",
-    "image": "",
-    "image_file": "",
-    "group": "cooking"
-  },
-  {
     "product_key": "extra_food",
     "name": "OATLY Ovesný nápoj s kávou různé druhy",
     "store": "Kaufland",
@@ -3600,22 +3504,6 @@
     "group": "cooking"
   },
   {
-    "product_key": "shrimp",
-    "name": "Koktejlové krevety 71/90 předvařené",
-    "store": "Kaufland",
-    "old_price": 146.9,
-    "new_price": 94.9,
-    "promo_text": "",
-    "min_quantity": 1,
-    "valid_until": "21.12–27.12",
-    "valid_to": "2026-12-27",
-    "fetched": "2026-12-23",
-    "pack": "225 g",
-    "image": "https://kaufland.media.schwarz/is/image/schwarz/8594014237375_CZ_P",
-    "image_file": "cz_kaufland_00036106.webp",
-    "group": "cooking"
-  },
-  {
     "product_key": "extra_food",
     "name": "Opavia Polomáčené Sušenky mini",
     "store": "Kaufland",
@@ -3630,6 +3518,22 @@
     "image": "https://kaufland.media.schwarz/is/image/schwarz/7622210136244_CZ_P",
     "image_file": "cz_kaufland_00025240.webp",
     "group": "extra"
+  },
+  {
+    "product_key": "shrimp",
+    "name": "Koktejlové krevety 71/90 předvařené",
+    "store": "Kaufland",
+    "old_price": 146.9,
+    "new_price": 94.9,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "21.12–27.12",
+    "valid_to": "2026-12-27",
+    "fetched": "2026-12-23",
+    "pack": "225 g",
+    "image": "https://kaufland.media.schwarz/is/image/schwarz/8594014237375_CZ_P",
+    "image_file": "cz_kaufland_00036106.webp",
+    "group": "cooking"
   },
   {
     "product_key": "hard_cheese",
@@ -4192,7 +4096,7 @@
     "group": "extra"
   },
   {
-    "product_key": "oats",
+    "product_key": "salami",
     "name": "Tesco Herkules 100 g",
     "store": "Tesco",
     "old_price": 29.9,
@@ -4720,22 +4624,6 @@
     "group": "extra"
   },
   {
-    "product_key": "cream_cheese",
-    "name": "Želetava Smetanito 150 g, dva druhy",
-    "store": "Tesco",
-    "old_price": 51.9,
-    "new_price": 34.9,
-    "promo_text": "s kartou Clubcard",
-    "min_quantity": 1,
-    "valid_until": "16.12–24.12",
-    "valid_to": "2026-12-24",
-    "fetched": "2026-12-23",
-    "pack": "150 g",
-    "image": "",
-    "image_file": "",
-    "group": "cooking"
-  },
-  {
     "product_key": "milk",
     "name": "Olma Selské čerstvé mléko",
     "store": "Kaufland",
@@ -5131,22 +5019,6 @@
     "valid_to": "2026-12-24",
     "fetched": "2026-12-23",
     "pack": "100 g",
-    "image": "",
-    "image_file": "",
-    "group": "cooking"
-  },
-  {
-    "product_key": "dumplings_frozen",
-    "name": "Nowaco Játrové knedlíčky 300 g",
-    "store": "Billa",
-    "old_price": 43.1,
-    "new_price": 29.9,
-    "promo_text": "s kartou BILLA klub",
-    "min_quantity": 1,
-    "valid_until": "16.12–24.12",
-    "valid_to": "2026-12-24",
-    "fetched": "2026-12-23",
-    "pack": "",
     "image": "",
     "image_file": "",
     "group": "cooking"
@@ -7536,7 +7408,7 @@
     "group": "cooking"
   },
   {
-    "product_key": "chicken_breast",
+    "product_key": "ham",
     "name": "Kuřecí šunka zauzená z pultu lahůdek",
     "store": "Billa",
     "old_price": 31.9,
@@ -7888,7 +7760,7 @@
     "group": "cooking"
   },
   {
-    "product_key": "mayonnaise",
+    "product_key": "salami",
     "name": "Agricol Poličanka Majonéza 230 ml",
     "store": "Albert",
     "old_price": 34.9,
@@ -8384,22 +8256,6 @@
     "group": "cooking"
   },
   {
-    "product_key": "beef_stew",
-    "name": "Hovězí přední bez kosti – kližka, chlazené, 1 kg",
-    "store": "Albert",
-    "old_price": 299.0,
-    "new_price": 249.0,
-    "promo_text": "",
-    "min_quantity": 1,
-    "valid_until": "21.12–24.12",
-    "valid_to": "2026-12-24",
-    "fetched": "2026-12-23",
-    "pack": "1 kg",
-    "image": "",
-    "image_file": "",
-    "group": "cooking"
-  },
-  {
     "product_key": "hard_cheese",
     "name": "Albert Cheddar 50% 100 g",
     "store": "Albert",
@@ -8411,6 +8267,22 @@
     "valid_to": "2026-12-24",
     "fetched": "2026-12-23",
     "pack": "100 g",
+    "image": "",
+    "image_file": "",
+    "group": "cooking"
+  },
+  {
+    "product_key": "beef_stew",
+    "name": "Hovězí přední bez kosti – kližka, chlazené, 1 kg",
+    "store": "Albert",
+    "old_price": 299.0,
+    "new_price": 249.0,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "21.12–24.12",
+    "valid_to": "2026-12-24",
+    "fetched": "2026-12-23",
+    "pack": "1 kg",
     "image": "",
     "image_file": "",
     "group": "cooking"
@@ -8512,22 +8384,6 @@
     "group": "cooking"
   },
   {
-    "product_key": "chicken_thigh",
-    "name": "Kuřecí stehna kořeněná z pultu lahůdek",
-    "store": "Billa",
-    "old_price": 18.9,
-    "new_price": 15.9,
-    "promo_text": "",
-    "min_quantity": 1,
-    "valid_until": "21.12–24.12",
-    "valid_to": "2026-12-24",
-    "fetched": "2026-12-23",
-    "pack": "100 g",
-    "image": "",
-    "image_file": "",
-    "group": "cooking"
-  },
-  {
     "product_key": "sour_cream",
     "name": "Srdce domova Zakysaná smetana 18% 400 g",
     "store": "Billa",
@@ -8608,7 +8464,7 @@
     "group": "cooking"
   },
   {
-    "product_key": "chicken_breast",
+    "product_key": "ham",
     "name": "Kuřecí prsní šunka 100 g",
     "store": "Billa",
     "old_price": 34.9,
@@ -8688,7 +8544,7 @@
     "group": "cooking"
   },
   {
-    "product_key": "chicken_breast",
+    "product_key": "ham",
     "name": "Kuřecí prsní šunka z pultu lahůdek",
     "store": "Billa",
     "old_price": 22.9,
@@ -8731,22 +8587,6 @@
     "valid_to": "2026-12-24",
     "fetched": "2026-12-23",
     "pack": "500 g",
-    "image": "",
-    "image_file": "",
-    "group": "cooking"
-  },
-  {
-    "product_key": "eggs",
-    "name": "Srdce domova Henri vejce 150 g",
-    "store": "Billa",
-    "old_price": 39.9,
-    "new_price": 34.9,
-    "promo_text": "",
-    "min_quantity": 1,
-    "valid_until": "21.12–24.12",
-    "valid_to": "2026-12-24",
-    "fetched": "2026-12-23",
-    "pack": "",
     "image": "",
     "image_file": "",
     "group": "cooking"
@@ -8928,22 +8768,6 @@
     "group": "cooking"
   },
   {
-    "product_key": "beef_steak",
-    "name": "K-Mistři od fochu Sirloin",
-    "store": "Kaufland",
-    "old_price": 999.0,
-    "new_price": 899.0,
-    "promo_text": "",
-    "min_quantity": 1,
-    "valid_until": "25.11–26.12",
-    "valid_to": "2026-12-26",
-    "fetched": "2026-12-23",
-    "pack": "100 g",
-    "image": "https://media.kaufland.com/images/PPIM/KMO/CZ300_20890222_P.jpg",
-    "image_file": "cz_kaufland_20890222.webp",
-    "group": "cooking"
-  },
-  {
     "product_key": "chicken_breast",
     "name": "Kuřecí prsní řízky",
     "store": "Kaufland",
@@ -8957,6 +8781,22 @@
     "pack": "1 kg",
     "image": "https://media.kaufland.com/images/PPIM/KMO/CZ300_00302040_P.jpg",
     "image_file": "cz_kaufland_00302040.webp",
+    "group": "cooking"
+  },
+  {
+    "product_key": "beef_steak",
+    "name": "K-Mistři od fochu Sirloin",
+    "store": "Kaufland",
+    "old_price": 999.0,
+    "new_price": 899.0,
+    "promo_text": "",
+    "min_quantity": 1,
+    "valid_until": "25.11–26.12",
+    "valid_to": "2026-12-26",
+    "fetched": "2026-12-23",
+    "pack": "100 g",
+    "image": "https://media.kaufland.com/images/PPIM/KMO/CZ300_20890222_P.jpg",
+    "image_file": "cz_kaufland_20890222.webp",
     "group": "cooking"
   },
   {
