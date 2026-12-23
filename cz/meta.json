@@ -1,25 +1,33 @@
 {
-  "updated_at": "2026-12-23T04:04:08+00:00",
-  "deals": 354,
-  "photos": 201,
+  "updated_at": "2026-12-23T04:49:21+00:00",
+  "deals": 562,
+  "photos": 194,
   "stores": [
     "Albert",
+    "Billa",
     "Kaufland",
     "Lidl",
-    "Penny"
+    "Penny",
+    "Tesco"
   ],
   "stats": {
     "Albert": {
       "last30": 153
     },
     "Kaufland": {
-      "last30": 156
+      "last30": 157
     },
     "Penny": {
       "last30": 15
     },
     "Lidl": {
       "last30": 28
+    },
+    "Tesco": {
+      "last30": 90
+    },
+    "Billa": {
+      "last30": 131
     }
   }
 }
