@@ -1,0 +1,25 @@
+{
+  "updated_at": "2026-12-23T04:04:08+00:00",
+  "deals": 354,
+  "photos": 201,
+  "stores": [
+    "Albert",
+    "Kaufland",
+    "Lidl",
+    "Penny"
+  ],
+  "stats": {
+    "Albert": {
+      "last30": 153
+    },
+    "Kaufland": {
+      "last30": 156
+    },
+    "Penny": {
+      "last30": 15
+    },
+    "Lidl": {
+      "last30": 28
+    }
+  }
+}
