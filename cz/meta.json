@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-23T06:48:40+00:00",
-  "deals": 563,
-  "photos": 508,
+  "updated_at": "2026-12-24T15:04:37+00:00",
+  "deals": 554,
+  "photos": 499,
   "stores": [
     "Albert",
     "Billa",
@@ -15,7 +15,7 @@
       "last30": 229
     },
     "Kaufland": {
-      "last30": 160
+      "last30": 170
     },
     "Penny": {
       "last30": 15
