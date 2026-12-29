@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-28T13:18:12+00:00",
-  "deals": 421,
-  "photos": 382,
+  "updated_at": "2026-12-29T00:29:42+00:00",
+  "deals": 472,
+  "photos": 430,
   "stores": [
     "Albert",
     "Billa",
@@ -12,7 +12,7 @@
   ],
   "stats": {
     "Albert": {
-      "last30": 339
+      "last30": 390
     },
     "Kaufland": {
       "last30": 298
